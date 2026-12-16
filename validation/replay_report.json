@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "scope": "All seven research scripts rerun locally against archived outputs",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "results": [
+    {
+      "file": "synthetic_calibration.csv",
+      "records": 6048,
+      "status": "byte-identical"
+    },
+    {
+      "file": "synthetic_test.csv",
+      "records": 28800,
+      "status": "byte-identical"
+    },
+    {
+      "file": "synthetic_bootstrap.csv",
+      "records": 18,
+      "status": "byte-identical"
+    },
+    {
+      "file": "protocol.csv",
+      "records": 600,
+      "status": "byte-identical"
+    },
+    {
+      "file": "serialization.csv",
+      "records": 120,
+      "status": "byte-identical"
+    },
+    {
+      "file": "measured.csv",
+      "records": 1200,
+      "status": "byte-identical"
+    },
+    {
+      "file": "floor_activation_ablation.csv",
+      "records": 6,
+      "status": "byte-identical"
+    },
+    {
+      "file": "v16_calibration.csv",
+      "records": 19872,
+      "status": "byte-identical"
+    },
+    {
+      "file": "v16_test.csv",
+      "records": 23040,
+      "status": "byte-identical"
+    },
+    {
+      "file": "v16_bootstrap.csv",
+      "records": 15,
+      "status": "byte-identical"
+    },
+    {
+      "file": "v16_sensitivity.csv",
+      "records": 20160,
+      "status": "byte-identical"
+    },
+    {
+      "file": "v16_collapse.csv",
+      "records": 4800,
+      "status": "byte-identical"
+    },
+    {
+      "file": "exact_results.json",
+      "records": null,
+      "status": "JSON values identical"
+    },
+    {
+      "file": "unknown_set_results.json",
+      "records": null,
+      "status": "JSON values identical"
+    },
+    {
+      "file": "range_v15_results.json",
+      "records": null,
+      "status": "regression counts identical; wall-clock timings vary"
+    },
+    {
+      "file": "numeric_v15_results.json",
+      "records": null,
+      "status": "JSON values identical"
+    }
+  ],
+  "limitations": [
+    "No independent author validation, institutional KPI data, deployed network tests, or public DOI.",
+    "Timing benchmark is implementation- and machine-dependent.",
+    "Figure 1 is an archived schematic; Figures 2 and 3 are data-derived."
+  ]
+}
