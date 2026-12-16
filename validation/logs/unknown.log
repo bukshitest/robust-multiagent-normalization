@@ -1,0 +1,8 @@
+{'profiles': 1610, 'subsets': 14154, 'replacement_cases': 226674, 'score_checks': 24150}
+ regime  active   n  mae_delta  retention_delta  regret_delta
+      0   False 934   0.000000         0.000000      0.000000
+      0    True  26  -0.000829         0.000000      0.000000
+      1   False 833   0.000000         0.000000      0.000000
+      1    True 127  -0.006195         0.023622      0.002400
+      2   False 698   0.000000         0.000000      0.000000
+      2    True 262  -0.097230         0.152672     -0.060422

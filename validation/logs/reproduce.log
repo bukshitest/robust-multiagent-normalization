@@ -1,0 +1,38 @@
+PROTOCOL 600 150 0.0 1.178255491221178e-13 8
+SERIAL         median        min        max
+n                                   
+5     1.472253   1.464505   1.478444
+35    6.342050   6.291005   6.403760
+100  16.927975  16.814545  17.122441
+500  81.924608  81.269197  82.662438
+summary_bytes    1127.000000
+pooled_bytes     7162.000000
+ratio               6.359688
+dtype: float64
+WINE SPANS [   2.77   66.   1257.  ]
+WINE ALL                              mae  retained    regret  active  converged
+method                                                                 
+Global min–max          0.179416  0.804167  0.013625     0.0        1.0
+Median extrema          0.017457  0.941667  0.000268     0.0        1.0
+Median local quantiles  0.111879  0.691667  0.008750     0.0        1.0
+Pooled quantiles        0.184336  0.712500  0.007985     0.0        1.0
+Regularized median      0.017457  0.941667  0.000268     0.0        1.0
+WINE NONCLEAN                              mae  retained    regret
+method                                              
+Global min–max          0.232221  0.766667  0.018118
+Median extrema          0.017693  0.938889  0.000343
+Median local quantiles  0.111749  0.694444  0.008321
+Pooled quantiles        0.210817  0.722222  0.007470
+Regularized median      0.017693  0.938889  0.000343
+COUNTS method     Global min–max  Median extrema  Median local quantiles  Pooled quantiles  Regularized median
+condition                                                                                              
+clean                  55              57                      41                41                  57
+collapse               59              56                      43                43                  56
+shift                  55              58                      44                46                  58
+spike                  24              55                      38                41                  55
+DISCORDANCES            only_med  only_global
+condition                       
+clean             2            0
+collapse          0            3
+shift             4            1
+spike            33            2
