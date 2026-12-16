@@ -1,0 +1,16 @@
+Running reproduce.py
+Running exact_regression.py
+Running range_v15.py
+Running numeric_v15.py
+Running synthetic.py
+Running calibration_bootstrap.py
+Running unknown_set.py
+Running experiment_v16.py
+Running final_audit_additions.py
+Running make_figures.py
+Running decision_stability.py
+Running resilient_scale.py
+Running make_figures_final.py
+Running theory_checks.py
+Running summarize.py
+PASS: 23 archived outputs matched. See /tmp/rep7/replay/comparison.json

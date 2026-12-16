@@ -1,0 +1,94 @@
+[
+  {
+    "file": "calibration_bootstrap.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "decision_stability.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "exact_results.json",
+    "status": "regression values matched (timing / rounding exceptions as documented)"
+  },
+  {
+    "file": "final_collapse_conventions.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "floor_activation_ablation.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "measured.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "numeric_v15_results.json",
+    "status": "regression values matched (timing / rounding exceptions as documented)"
+  },
+  {
+    "file": "protocol.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "range_v15_results.json",
+    "status": "regression values matched (timing / rounding exceptions as documented)"
+  },
+  {
+    "file": "resilient_scale.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "resilient_scale_summary.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "resilient_scale_trace.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "serialization.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "synthetic_bootstrap.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "synthetic_calibration.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "synthetic_test.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "theory_checks.json",
+    "status": "regression values matched (timing / rounding exceptions as documented)"
+  },
+  {
+    "file": "unknown_set_results.json",
+    "status": "regression values matched (timing / rounding exceptions as documented)"
+  },
+  {
+    "file": "v16_bootstrap.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "v16_calibration.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "v16_collapse.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "v16_sensitivity.csv",
+    "status": "byte-identical"
+  },
+  {
+    "file": "v16_test.csv",
+    "status": "byte-identical"
+  }
+]

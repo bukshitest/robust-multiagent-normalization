@@ -1,0 +1,11 @@
+{
+ "prop4_cases": 200000,
+ "prop4_violations": 0,
+ "prop2_cases": 63000,
+ "prop2_violations": 0,
+ "prop7_cases": 45000,
+ "prop7_disagreements": 0,
+ "cor2_cases": 20000,
+ "cor2_certified": 8118,
+ "cor2_violations": 0
+}

@@ -1,6 +1,6 @@
-"""Section 6.11: decision-level stability under exact range collapse.
+"""Section 6.10: decision-level stability under exact range collapse.
 
-Extends the majority-preserving collapse design (Appendix B) to a complete
+Extends the majority-preserving collapse design (Section 6.9) to a complete
 three-criterion decision task and checks the margin condition of Corollary 2.
 Writes decision_stability.csv to the working directory.
 """
