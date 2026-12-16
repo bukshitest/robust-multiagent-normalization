@@ -1,0 +1,27 @@
+{
+  "exact": {
+    "reliable": 11649,
+    "replacements": 398805,
+    "odd": 8712,
+    "points": 60638,
+    "strict": 550,
+    "score_checks": 69894
+  },
+  "calibration": {
+    "configurations": 360,
+    "replacements": 18045,
+    "floor_checks": 6242,
+    "envelope_checks": 18726,
+    "feasible": 245,
+    "infeasible": 115,
+    "positive_lower": 70,
+    "finite_upper": 154,
+    "singleton": 20
+  },
+  "floating": {
+    "perturbation": 20000,
+    "trust": 20000,
+    "excess_perturbation": 1.1102230246251565e-16,
+    "excess_trust": 0
+  }
+}

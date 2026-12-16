@@ -1,0 +1,1201 @@
+K,condition,trial,method,mae,retained,regret,active,it,converged
+3,clean,0,Global min–max,0.022338587097574678,1,0.0,False,4,True
+3,clean,0,Median extrema,0.01834929623000887,1,0.0,False,4,True
+3,clean,0,Regularized median,0.01834929623000887,1,0.0,False,4,True
+3,clean,0,Pooled quantiles,0.1369747884313139,0,0.0709515859766277,False,6,True
+3,clean,0,Median local quantiles,0.14930623955287464,0,0.0709515859766277,False,6,True
+3,clean,1,Global min–max,0.01864370629851305,0,0.0008948545861297841,False,5,True
+3,clean,1,Median extrema,0.01543989567507377,0,0.0008948545861297841,False,5,True
+3,clean,1,Regularized median,0.01543989567507377,0,0.0008948545861297841,False,5,True
+3,clean,1,Pooled quantiles,0.1242858474401397,0,0.0008948545861297841,False,7,True
+3,clean,1,Median local quantiles,0.13413256473844626,0,0.0008948545861297841,False,7,True
+3,clean,2,Global min–max,0.021538617474466348,1,0.0,False,5,True
+3,clean,2,Median extrema,0.015488325135055143,1,0.0,False,5,True
+3,clean,2,Regularized median,0.015488325135055143,1,0.0,False,5,True
+3,clean,2,Pooled quantiles,0.11868238690486929,1,0.0,False,8,True
+3,clean,2,Median local quantiles,0.12120038154443862,1,0.0,False,8,True
+3,clean,3,Global min–max,0.024867413329288466,1,0.0,False,6,True
+3,clean,3,Median extrema,0.017134158114383517,1,0.0,False,6,True
+3,clean,3,Regularized median,0.017134158114383517,1,0.0,False,6,True
+3,clean,3,Pooled quantiles,0.12729149274496904,0,0.07980578872347169,False,7,True
+3,clean,3,Median local quantiles,0.12240689467006707,1,0.0,False,7,True
+3,clean,4,Global min–max,0.011556914442082166,1,0.0,False,3,True
+3,clean,4,Median extrema,0.010129128095006774,1,0.0,False,3,True
+3,clean,4,Regularized median,0.010129128095006774,1,0.0,False,3,True
+3,clean,4,Pooled quantiles,0.09095439118902172,1,0.0,False,5,True
+3,clean,4,Median local quantiles,0.10580805523610452,0,0.06705398284237213,False,5,True
+3,clean,5,Global min–max,0.016013817415915853,1,0.0,False,4,True
+3,clean,5,Median extrema,0.012295704933040887,1,0.0,False,4,True
+3,clean,5,Regularized median,0.012295704933040887,1,0.0,False,4,True
+3,clean,5,Pooled quantiles,0.08726937905253242,1,0.0,False,5,True
+3,clean,5,Median local quantiles,0.09090453789804122,1,0.0,False,5,True
+3,clean,6,Global min–max,0.02311029620817896,1,0.0,False,5,True
+3,clean,6,Median extrema,0.01988536651322213,1,0.0,False,6,True
+3,clean,6,Regularized median,0.01988536651322213,1,0.0,False,6,True
+3,clean,6,Pooled quantiles,0.07912870013456631,1,0.0,False,6,True
+3,clean,6,Median local quantiles,0.0833019852762478,1,0.0,False,6,True
+3,clean,7,Global min–max,0.021637274401733717,1,0.0,False,6,True
+3,clean,7,Median extrema,0.018684016907219353,1,0.0,False,6,True
+3,clean,7,Regularized median,0.018684016907219353,1,0.0,False,6,True
+3,clean,7,Pooled quantiles,0.07842478884516595,1,0.0,False,7,True
+3,clean,7,Median local quantiles,0.08472106559805145,1,0.0,False,7,True
+3,clean,8,Global min–max,0.020790829930733678,1,0.0,False,5,True
+3,clean,8,Median extrema,0.016125839294796378,1,0.0,False,5,True
+3,clean,8,Regularized median,0.016125839294796378,1,0.0,False,5,True
+3,clean,8,Pooled quantiles,0.09647071918504288,1,0.0,False,6,True
+3,clean,8,Median local quantiles,0.0990086423989459,1,0.0,False,6,True
+3,clean,9,Global min–max,0.01393520137621588,1,0.0,False,4,True
+3,clean,9,Median extrema,0.011847483634698704,1,0.0,False,4,True
+3,clean,9,Regularized median,0.011847483634698704,1,0.0,False,4,True
+3,clean,9,Pooled quantiles,0.14692669100157776,0,0.04568713450292394,False,6,True
+3,clean,9,Median local quantiles,0.1574765673951526,0,0.04568713450292394,False,6,True
+3,clean,10,Global min–max,0.020538459702699362,1,0.0,False,5,True
+3,clean,10,Median extrema,0.016742030425831642,1,0.0,False,5,True
+3,clean,10,Regularized median,0.016742030425831642,1,0.0,False,5,True
+3,clean,10,Pooled quantiles,0.12120785092524933,0,0.03542105263157888,False,7,True
+3,clean,10,Median local quantiles,0.1226981278193238,0,0.03542105263157888,False,7,True
+3,clean,11,Global min–max,0.02167933895596919,1,0.0,False,4,True
+3,clean,11,Median extrema,0.015594112560204222,1,0.0,False,4,True
+3,clean,11,Regularized median,0.015594112560204222,1,0.0,False,4,True
+3,clean,11,Pooled quantiles,0.10442573319226205,1,0.0,False,6,True
+3,clean,11,Median local quantiles,0.10679823782008246,1,0.0,False,7,True
+3,clean,12,Global min–max,0.015333245720958,1,0.0,False,4,True
+3,clean,12,Median extrema,0.013020573490140262,1,0.0,False,4,True
+3,clean,12,Regularized median,0.013020573490140262,1,0.0,False,4,True
+3,clean,12,Pooled quantiles,0.06712526140339804,1,0.0,False,4,True
+3,clean,12,Median local quantiles,0.07616883971773218,1,0.0,False,5,True
+3,clean,13,Global min–max,0.02399203911962671,1,0.0,False,6,True
+3,clean,13,Median extrema,0.01911572839906835,1,0.0,False,6,True
+3,clean,13,Regularized median,0.01911572839906835,1,0.0,False,6,True
+3,clean,13,Pooled quantiles,0.09690176901030077,1,0.0,False,7,True
+3,clean,13,Median local quantiles,0.10097326077447023,1,0.0,False,7,True
+3,clean,14,Global min–max,0.02380159253669495,1,0.0,False,5,True
+3,clean,14,Median extrema,0.019392710657212275,1,0.0,False,5,True
+3,clean,14,Regularized median,0.019392710657212275,1,0.0,False,5,True
+3,clean,14,Pooled quantiles,0.12307847983632368,0,0.029845626072041026,False,7,True
+3,clean,14,Median local quantiles,0.12644890805768433,0,0.029845626072041026,False,7,True
+3,clean,15,Global min–max,0.018189670371496876,1,0.0,False,5,True
+3,clean,15,Median extrema,0.01567830925372414,1,0.0,False,5,True
+3,clean,15,Regularized median,0.01567830925372414,1,0.0,False,5,True
+3,clean,15,Pooled quantiles,0.10515572441030954,1,0.0,False,6,True
+3,clean,15,Median local quantiles,0.11533571169093297,1,0.0,False,6,True
+3,clean,16,Global min–max,0.018593515910431232,1,0.0,False,5,True
+3,clean,16,Median extrema,0.016208870161196938,1,0.0,False,5,True
+3,clean,16,Regularized median,0.016208870161196938,1,0.0,False,5,True
+3,clean,16,Pooled quantiles,0.10035000493105246,1,0.0,False,6,True
+3,clean,16,Median local quantiles,0.10370373449504455,1,0.0,False,6,True
+3,clean,17,Global min–max,0.020178137516459218,1,0.0,False,5,True
+3,clean,17,Median extrema,0.017916398970224883,1,0.0,False,5,True
+3,clean,17,Regularized median,0.017916398970224883,1,0.0,False,5,True
+3,clean,17,Pooled quantiles,0.11414890686426289,1,0.0,False,6,True
+3,clean,17,Median local quantiles,0.12708056876160667,1,0.0,False,6,True
+3,clean,18,Global min–max,0.028000768795890852,1,0.0,False,6,True
+3,clean,18,Median extrema,0.022768927378678368,1,0.0,False,6,True
+3,clean,18,Regularized median,0.022768927378678368,1,0.0,False,6,True
+3,clean,18,Pooled quantiles,0.1086161611829357,1,0.0,False,7,True
+3,clean,18,Median local quantiles,0.12052262418970972,1,0.0,False,8,True
+3,clean,19,Global min–max,0.023022766625306255,1,0.0,False,5,True
+3,clean,19,Median extrema,0.018416732618576376,1,0.0,False,6,True
+3,clean,19,Regularized median,0.018416732618576376,1,0.0,False,6,True
+3,clean,19,Pooled quantiles,0.09428019191764768,0,0.02138935306755793,False,8,True
+3,clean,19,Median local quantiles,0.09565585331250445,0,0.02138935306755793,False,8,True
+3,clean,20,Global min–max,0.014726259403263508,0,0.0015821824252542221,False,3,True
+3,clean,20,Median extrema,0.012002449765374157,0,0.0015821824252542221,False,3,True
+3,clean,20,Regularized median,0.012002449765374157,0,0.0015821824252542221,False,3,True
+3,clean,20,Pooled quantiles,0.13908206447412536,0,0.0015821824252542221,False,5,True
+3,clean,20,Median local quantiles,0.14340185387021687,0,0.0015821824252542221,False,5,True
+3,clean,21,Global min–max,0.019197057667351827,1,0.0,False,4,True
+3,clean,21,Median extrema,0.016810051518427935,1,0.0,False,4,True
+3,clean,21,Regularized median,0.016810051518427935,1,0.0,False,4,True
+3,clean,21,Pooled quantiles,0.09945698445444504,1,0.0,False,5,True
+3,clean,21,Median local quantiles,0.11262109456869193,1,0.0,False,5,True
+3,clean,22,Global min–max,0.01750775489316508,1,0.0,False,5,True
+3,clean,22,Median extrema,0.016493858053428945,1,0.0,False,5,True
+3,clean,22,Regularized median,0.016493858053428945,1,0.0,False,5,True
+3,clean,22,Pooled quantiles,0.1307179291551561,0,0.04940519105984141,False,7,True
+3,clean,22,Median local quantiles,0.14312551819481736,0,0.04940519105984141,False,7,True
+3,clean,23,Global min–max,0.016273919291810848,1,0.0,False,4,True
+3,clean,23,Median extrema,0.014362392096297956,1,0.0,False,4,True
+3,clean,23,Regularized median,0.014362392096297956,1,0.0,False,4,True
+3,clean,23,Pooled quantiles,0.11302343567466835,0,0.03187421358917894,False,5,True
+3,clean,23,Median local quantiles,0.12079916563171103,0,0.03187421358917894,False,6,True
+3,clean,24,Global min–max,0.014105841956345976,1,0.0,False,3,True
+3,clean,24,Median extrema,0.012330237036624813,1,0.0,False,3,True
+3,clean,24,Regularized median,0.012330237036624813,1,0.0,False,3,True
+3,clean,24,Pooled quantiles,0.11941954232815158,1,0.0,False,6,True
+3,clean,24,Median local quantiles,0.12891700407517123,1,0.0,False,6,True
+3,clean,25,Global min–max,0.019311936934368532,1,0.0,False,5,True
+3,clean,25,Median extrema,0.016360383087516597,1,0.0,False,5,True
+3,clean,25,Regularized median,0.016360383087516597,1,0.0,False,5,True
+3,clean,25,Pooled quantiles,0.12618278696249458,1,0.0,False,6,True
+3,clean,25,Median local quantiles,0.13712171337376414,1,0.0,False,6,True
+3,clean,26,Global min–max,0.018529537538093,1,0.0,False,5,True
+3,clean,26,Median extrema,0.015058888130753022,1,0.0,False,5,True
+3,clean,26,Regularized median,0.015058888130753022,1,0.0,False,5,True
+3,clean,26,Pooled quantiles,0.11483539752008357,1,0.0,False,6,True
+3,clean,26,Median local quantiles,0.1246269056532821,1,0.0,False,6,True
+3,clean,27,Global min–max,0.014203518221398516,1,0.0,False,4,True
+3,clean,27,Median extrema,0.011393443511253265,1,0.0,False,4,True
+3,clean,27,Regularized median,0.011393443511253265,1,0.0,False,4,True
+3,clean,27,Pooled quantiles,0.12800817813185092,1,0.0,False,5,True
+3,clean,27,Median local quantiles,0.13086670570528205,1,0.0,False,5,True
+3,clean,28,Global min–max,0.016115511085766344,1,0.0,False,4,True
+3,clean,28,Median extrema,0.013983282442335297,1,0.0,False,4,True
+3,clean,28,Regularized median,0.013983282442335297,1,0.0,False,4,True
+3,clean,28,Pooled quantiles,0.08933544505661593,1,0.0,False,4,True
+3,clean,28,Median local quantiles,0.09508842672305927,1,0.0,False,5,True
+3,clean,29,Global min–max,0.018442594863954477,1,0.0,False,4,True
+3,clean,29,Median extrema,0.015208506204548828,1,0.0,False,4,True
+3,clean,29,Regularized median,0.015208506204548828,1,0.0,False,4,True
+3,clean,29,Pooled quantiles,0.12070885452317129,1,0.0,False,5,True
+3,clean,29,Median local quantiles,0.12403935215637761,1,0.0,False,5,True
+3,spike,0,Global min–max,0.39606884838842843,0,0.1051201901910715,False,11,True
+3,spike,0,Median extrema,0.011811606059815367,1,0.0,False,9,True
+3,spike,0,Regularized median,0.011811606059815367,1,0.0,False,9,True
+3,spike,0,Pooled quantiles,0.10853467577113911,1,0.0,False,9,True
+3,spike,0,Median local quantiles,0.11385901265160858,1,0.0,False,9,True
+3,spike,1,Global min–max,0.36315677135989166,1,0.0,False,11,True
+3,spike,1,Median extrema,0.01989020702971759,1,0.0,False,11,True
+3,spike,1,Regularized median,0.01989020702971759,1,0.0,False,11,True
+3,spike,1,Pooled quantiles,0.08182831729105094,1,0.0,False,11,True
+3,spike,1,Median local quantiles,0.08358272559888143,1,0.0,False,11,True
+3,spike,2,Global min–max,0.4080816630783158,0,0.1222466960352423,False,11,True
+3,spike,2,Median extrema,0.011296823088007306,1,0.0,False,10,True
+3,spike,2,Regularized median,0.011296823088007306,1,0.0,False,10,True
+3,spike,2,Pooled quantiles,0.09424453982397091,1,0.0,False,9,True
+3,spike,2,Median local quantiles,0.10265777854344699,1,0.0,False,8,True
+3,spike,3,Global min–max,0.44814750362612493,0,0.131623427672956,False,11,True
+3,spike,3,Median extrema,0.009195027203370676,1,0.0,False,11,True
+3,spike,3,Regularized median,0.009195027203370676,1,0.0,False,11,True
+3,spike,3,Pooled quantiles,0.08530299639220684,1,0.0,False,12,True
+3,spike,3,Median local quantiles,0.08987159744687145,1,0.0,False,12,True
+3,spike,4,Global min–max,0.2815005633786764,0,0.003134288855409423,False,11,True
+3,spike,4,Median extrema,0.02114483658114738,1,0.0,False,10,True
+3,spike,4,Regularized median,0.02114483658114738,1,0.0,False,10,True
+3,spike,4,Pooled quantiles,0.12019729774783018,0,0.02479192299341397,False,11,True
+3,spike,4,Median local quantiles,0.12076445367010458,0,0.02479192299341397,False,11,True
+3,spike,5,Global min–max,0.44512488573411485,1,0.0,False,11,True
+3,spike,5,Median extrema,0.007645115045359359,1,0.0,False,8,True
+3,spike,5,Regularized median,0.007645115045359359,1,0.0,False,8,True
+3,spike,5,Pooled quantiles,0.13425388402766886,1,0.0,False,10,True
+3,spike,5,Median local quantiles,0.13652568028229464,1,0.0,False,10,True
+3,spike,6,Global min–max,0.45359873982980997,0,0.09597083725305741,False,11,True
+3,spike,6,Median extrema,0.019209276912471915,0,0.035,False,9,True
+3,spike,6,Regularized median,0.019209276912471915,0,0.035,False,9,True
+3,spike,6,Pooled quantiles,0.09643346870224247,0,0.06373684210526326,False,10,True
+3,spike,6,Median local quantiles,0.10168960425655629,0,0.06373684210526326,False,9,True
+3,spike,7,Global min–max,0.43531431037867796,1,0.0,False,11,True
+3,spike,7,Median extrema,0.01920151913553723,1,0.0,False,8,True
+3,spike,7,Regularized median,0.01920151913553723,1,0.0,False,8,True
+3,spike,7,Pooled quantiles,0.07437625119023827,1,0.0,False,7,True
+3,spike,7,Median local quantiles,0.08079735964554254,1,0.0,False,7,True
+3,spike,8,Global min–max,0.27579507930058594,0,0.15322539987747935,False,11,True
+3,spike,8,Median extrema,0.007230655865259245,1,0.0,False,11,True
+3,spike,8,Regularized median,0.007230655865259245,1,0.0,False,11,True
+3,spike,8,Pooled quantiles,0.09809268646640619,1,0.0,False,11,True
+3,spike,8,Median local quantiles,0.11000571454348128,1,0.0,False,11,True
+3,spike,9,Global min–max,0.4895732888350312,1,0.0,False,11,True
+3,spike,9,Median extrema,0.01520418176077941,1,0.0,False,10,True
+3,spike,9,Regularized median,0.01520418176077941,1,0.0,False,10,True
+3,spike,9,Pooled quantiles,0.11892445761918934,1,0.0,False,11,True
+3,spike,9,Median local quantiles,0.1252015316869598,1,0.0,False,11,True
+3,spike,10,Global min–max,0.3291950656299104,0,0.03788278775079196,False,11,True
+3,spike,10,Median extrema,0.007624334309558209,1,0.0,False,8,True
+3,spike,10,Regularized median,0.007624334309558209,1,0.0,False,8,True
+3,spike,10,Pooled quantiles,0.10733787551134864,1,0.0,False,8,True
+3,spike,10,Median local quantiles,0.11059688759169903,1,0.0,False,8,True
+3,spike,11,Global min–max,0.38168586397598886,0,0.0063673159625600995,False,11,True
+3,spike,11,Median extrema,0.005369916815400465,1,0.0,False,10,True
+3,spike,11,Regularized median,0.005369916815400465,1,0.0,False,10,True
+3,spike,11,Pooled quantiles,0.12021692941901864,1,0.0,False,10,True
+3,spike,11,Median local quantiles,0.12860897751994096,1,0.0,False,10,True
+3,spike,12,Global min–max,0.4962804848735195,0,0.12360074626865672,False,11,True
+3,spike,12,Median extrema,0.021383173645490472,1,0.0,False,8,True
+3,spike,12,Regularized median,0.021383173645490472,1,0.0,False,8,True
+3,spike,12,Pooled quantiles,0.09858939005757054,0,0.023893568400600557,False,8,True
+3,spike,12,Median local quantiles,0.09540416444977076,0,0.023893568400600557,False,8,True
+3,spike,13,Global min–max,0.3579596483714599,1,0.0,False,11,True
+3,spike,13,Median extrema,0.008691427374087422,1,0.0,False,10,True
+3,spike,13,Regularized median,0.008691427374087422,1,0.0,False,10,True
+3,spike,13,Pooled quantiles,0.11358100568093879,1,0.0,False,9,True
+3,spike,13,Median local quantiles,0.12663014898369027,1,0.0,False,9,True
+3,spike,14,Global min–max,0.31758992635753314,0,0.08365097159940207,False,10,True
+3,spike,14,Median extrema,0.025386942746839048,0,0.0034426382660687205,False,8,True
+3,spike,14,Regularized median,0.025386942746839048,0,0.0034426382660687205,False,8,True
+3,spike,14,Pooled quantiles,0.10650210736576839,1,0.0,False,8,True
+3,spike,14,Median local quantiles,0.11448817135161332,1,0.0,False,8,True
+3,spike,15,Global min–max,0.43449944213306657,0,0.06479489516864173,False,11,True
+3,spike,15,Median extrema,0.018142794320551017,1,0.0,False,7,True
+3,spike,15,Regularized median,0.018142794320551017,1,0.0,False,7,True
+3,spike,15,Pooled quantiles,0.10330015947877813,1,0.0,False,7,True
+3,spike,15,Median local quantiles,0.11188087864382883,0,0.06479489516864173,False,7,True
+3,spike,16,Global min–max,0.43062468332877,0,0.048081714251270835,False,11,True
+3,spike,16,Median extrema,0.007993947226424445,1,0.0,False,9,True
+3,spike,16,Regularized median,0.007993947226424445,1,0.0,False,9,True
+3,spike,16,Pooled quantiles,0.10733248809632827,0,0.012659394399438112,False,10,True
+3,spike,16,Median local quantiles,0.110668768230883,0,0.012659394399438112,False,10,True
+3,spike,17,Global min–max,0.27137944366175487,1,0.0,False,11,True
+3,spike,17,Median extrema,0.023315043763263918,0,0.0,False,10,True
+3,spike,17,Regularized median,0.023315043763263918,0,0.0,False,10,True
+3,spike,17,Pooled quantiles,0.11773827744463267,0,0.035908750211562174,False,11,True
+3,spike,17,Median local quantiles,0.12142654287773998,0,0.035908750211562174,False,11,True
+3,spike,18,Global min–max,0.4220426086936949,1,0.0,False,11,True
+3,spike,18,Median extrema,0.012296833192822328,1,0.0,False,11,True
+3,spike,18,Regularized median,0.012296833192822328,1,0.0,False,11,True
+3,spike,18,Pooled quantiles,0.08021806080901477,1,0.0,False,11,True
+3,spike,18,Median local quantiles,0.08412543763147717,1,0.0,False,11,True
+3,spike,19,Global min–max,0.5318499539480128,1,0.0,False,10,True
+3,spike,19,Median extrema,0.010803400548753115,1,0.0,False,6,True
+3,spike,19,Regularized median,0.010803400548753115,1,0.0,False,6,True
+3,spike,19,Pooled quantiles,0.12237111131724006,1,0.0,False,7,True
+3,spike,19,Median local quantiles,0.12759543521981948,1,0.0,False,7,True
+3,spike,20,Global min–max,0.45742963303530443,1,0.0,False,11,True
+3,spike,20,Median extrema,0.015224762955030575,1,0.0,False,8,True
+3,spike,20,Regularized median,0.015224762955030575,1,0.0,False,8,True
+3,spike,20,Pooled quantiles,0.11537591383224785,0,0.004629629629629692,False,10,True
+3,spike,20,Median local quantiles,0.1272384666157844,0,0.004629629629629692,False,10,True
+3,spike,21,Global min–max,0.4248196142656707,0,0.10138116007419676,False,11,True
+3,spike,21,Median extrema,0.009821983238118353,1,0.0,False,9,True
+3,spike,21,Regularized median,0.009821983238118353,1,0.0,False,9,True
+3,spike,21,Pooled quantiles,0.11770621474615041,0,0.01330776557878377,False,9,True
+3,spike,21,Median local quantiles,0.12002783619254075,0,0.01330776557878377,False,9,True
+3,spike,22,Global min–max,0.4704784895192043,0,0.175,False,11,True
+3,spike,22,Median extrema,0.014937990275366565,1,0.0,False,10,True
+3,spike,22,Regularized median,0.014937990275366565,1,0.0,False,10,True
+3,spike,22,Pooled quantiles,0.08706161056440204,0,0.013780807077728649,False,11,True
+3,spike,22,Median local quantiles,0.0906122538311011,0,0.013780807077728649,False,11,True
+3,spike,23,Global min–max,0.48559421875609293,0,0.11831187410586552,False,11,True
+3,spike,23,Median extrema,0.018225788978613922,1,0.0,False,10,True
+3,spike,23,Regularized median,0.018225788978613922,1,0.0,False,10,True
+3,spike,23,Pooled quantiles,0.10750497987866804,1,0.0,False,10,True
+3,spike,23,Median local quantiles,0.11064764422177459,1,0.0,False,10,True
+3,spike,24,Global min–max,0.4887940202573481,0,0.09410463378176381,False,11,True
+3,spike,24,Median extrema,0.00472137207231183,1,0.0,False,10,True
+3,spike,24,Regularized median,0.00472137207231183,1,0.0,False,10,True
+3,spike,24,Pooled quantiles,0.1080846664073083,1,0.0,False,11,True
+3,spike,24,Median local quantiles,0.1132223196438398,1,0.0,False,11,True
+3,spike,25,Global min–max,0.40478565483596596,1,0.0,False,11,True
+3,spike,25,Median extrema,0.008228027355910581,1,0.0,False,9,True
+3,spike,25,Regularized median,0.008228027355910581,1,0.0,False,9,True
+3,spike,25,Pooled quantiles,0.10416557337729111,1,0.0,False,9,True
+3,spike,25,Median local quantiles,0.10687379421144619,1,0.0,False,9,True
+3,spike,26,Global min–max,0.31532892309482435,1,0.0,False,11,True
+3,spike,26,Median extrema,0.006995566783266667,1,0.0,False,11,True
+3,spike,26,Regularized median,0.006995566783266667,1,0.0,False,11,True
+3,spike,26,Pooled quantiles,0.12036184370391004,0,0.013050043140638512,False,11,True
+3,spike,26,Median local quantiles,0.13376326248615042,0,0.013050043140638512,False,11,True
+3,spike,27,Global min–max,0.39409731208586063,1,0.0,False,11,True
+3,spike,27,Median extrema,0.008975818541287296,1,0.0,False,11,True
+3,spike,27,Regularized median,0.008975818541287296,1,0.0,False,11,True
+3,spike,27,Pooled quantiles,0.09498935951119608,1,0.0,False,12,True
+3,spike,27,Median local quantiles,0.10205047321821495,1,0.0,False,12,True
+3,spike,28,Global min–max,0.3917496887610229,0,0.11554921540656204,False,11,True
+3,spike,28,Median extrema,0.012068036991442117,1,0.0,False,11,True
+3,spike,28,Regularized median,0.012068036991442117,1,0.0,False,11,True
+3,spike,28,Pooled quantiles,0.10384343911840434,1,0.0,False,11,True
+3,spike,28,Median local quantiles,0.1133828281141815,1,0.0,False,11,True
+3,spike,29,Global min–max,0.38485584156740626,0,0.04866666666666669,False,11,True
+3,spike,29,Median extrema,0.007229061799937159,1,0.0,False,10,True
+3,spike,29,Regularized median,0.007229061799937159,1,0.0,False,10,True
+3,spike,29,Pooled quantiles,0.07965033144822435,0,0.0031738868832731915,False,11,True
+3,spike,29,Median local quantiles,0.08096640529697693,0,0.0031738868832731915,False,10,True
+3,shift,0,Global min–max,0.3733777112606539,1,0.0,False,12,True
+3,shift,0,Median extrema,0.018724726113531244,1,0.0,False,12,True
+3,shift,0,Regularized median,0.018724726113531244,1,0.0,False,12,True
+3,shift,0,Pooled quantiles,0.46627458789255716,1,0.0,False,12,True
+3,shift,0,Median local quantiles,0.1554855142748056,0,0.05411211858794761,False,13,True
+3,shift,1,Global min–max,0.40062551521044165,1,0.0,False,12,True
+3,shift,1,Median extrema,0.018364161534350682,1,0.0,False,12,True
+3,shift,1,Regularized median,0.018364161534350682,1,0.0,False,12,True
+3,shift,1,Pooled quantiles,0.483991714942906,0,0.055682358535425636,False,12,True
+3,shift,1,Median local quantiles,0.09373861062432579,0,0.027151688064669555,False,12,True
+3,shift,2,Global min–max,0.2469774027770762,1,0.0,False,12,True
+3,shift,2,Median extrema,0.01718013936572853,1,0.0,False,13,True
+3,shift,2,Regularized median,0.01718013936572853,1,0.0,False,13,True
+3,shift,2,Pooled quantiles,0.26129436186010185,1,0.0,False,12,True
+3,shift,2,Median local quantiles,0.1081061020230679,0,0.06757359500446028,False,13,True
+3,shift,3,Global min–max,0.3584118075596764,1,0.0,False,12,True
+3,shift,3,Median extrema,0.013833274133397558,1,0.0,False,12,True
+3,shift,3,Regularized median,0.013833274133397558,1,0.0,False,12,True
+3,shift,3,Pooled quantiles,0.4335089053015104,0,0.10649684102479393,False,12,True
+3,shift,3,Median local quantiles,0.12183027766303804,1,0.0,False,12,True
+3,shift,4,Global min–max,0.35660856389721374,1,0.0,False,12,True
+3,shift,4,Median extrema,0.020226425154045106,1,0.0,False,12,True
+3,shift,4,Regularized median,0.020226425154045106,1,0.0,False,12,True
+3,shift,4,Pooled quantiles,0.41061279517995164,1,0.0,False,12,True
+3,shift,4,Median local quantiles,0.11632680647124054,1,0.0,False,12,True
+3,shift,5,Global min–max,0.3344198209572907,1,0.0,False,12,True
+3,shift,5,Median extrema,0.014136188730898218,1,0.0,False,13,True
+3,shift,5,Regularized median,0.014136188730898218,1,0.0,False,13,True
+3,shift,5,Pooled quantiles,0.36780888993288247,1,0.0,False,12,True
+3,shift,5,Median local quantiles,0.08413072586808222,1,0.0,False,13,True
+3,shift,6,Global min–max,0.34665100927714243,1,0.0,False,12,True
+3,shift,6,Median extrema,0.03672245352316872,1,0.0,False,12,True
+3,shift,6,Regularized median,0.03672245352316872,1,0.0,False,12,True
+3,shift,6,Pooled quantiles,0.4017896597645733,1,0.0,False,12,True
+3,shift,6,Median local quantiles,0.1067535026815776,1,0.0,False,13,True
+3,shift,7,Global min–max,0.2873865904782077,1,0.0,False,12,True
+3,shift,7,Median extrema,0.02403554516706259,1,0.0,False,13,True
+3,shift,7,Regularized median,0.02403554516706259,1,0.0,False,13,True
+3,shift,7,Pooled quantiles,0.3109745959178324,1,0.0,False,12,True
+3,shift,7,Median local quantiles,0.0937079212159352,1,0.0,False,13,True
+3,shift,8,Global min–max,0.3255074618720342,1,0.0,False,12,True
+3,shift,8,Median extrema,0.020960634895897143,1,0.0,False,13,True
+3,shift,8,Regularized median,0.020960634895897143,1,0.0,False,13,True
+3,shift,8,Pooled quantiles,0.3616338740343302,1,0.0,False,12,True
+3,shift,8,Median local quantiles,0.09281397316216214,1,0.0,False,13,True
+3,shift,9,Global min–max,0.4025785520024277,1,0.0,False,12,True
+3,shift,9,Median extrema,0.005274037042809976,1,0.0,False,12,True
+3,shift,9,Regularized median,0.005274037042809976,1,0.0,False,12,True
+3,shift,9,Pooled quantiles,0.5049009744045225,0,0.021562900128040977,False,12,True
+3,shift,9,Median local quantiles,0.10355717479872562,0,0.021562900128040977,False,12,True
+3,shift,10,Global min–max,0.2917581877644508,0,0.01604093567251466,False,12,True
+3,shift,10,Median extrema,0.020048592250915338,1,0.0,False,13,True
+3,shift,10,Regularized median,0.020048592250915338,1,0.0,False,13,True
+3,shift,10,Pooled quantiles,0.33504673857651196,1,0.0,False,12,True
+3,shift,10,Median local quantiles,0.09427807226717162,1,0.0,False,13,True
+3,shift,11,Global min–max,0.40093995161243995,1,0.0,False,12,True
+3,shift,11,Median extrema,0.020982745202032915,0,4.952701698769657e-05,False,12,True
+3,shift,11,Regularized median,0.020982745202032915,0,4.952701698769657e-05,False,12,True
+3,shift,11,Pooled quantiles,0.48879572505471375,0,0.03110195398394623,False,12,True
+3,shift,11,Median local quantiles,0.14163446840052482,0,4.952701698769657e-05,False,13,True
+3,shift,12,Global min–max,0.25699015926772284,0,0.0018373947198717794,False,11,True
+3,shift,12,Median extrema,0.018728739046227186,0,0.0018373947198717794,False,13,True
+3,shift,12,Regularized median,0.018728739046227186,0,0.0018373947198717794,False,13,True
+3,shift,12,Pooled quantiles,0.2864312879161772,0,0.030604518007543047,False,12,True
+3,shift,12,Median local quantiles,0.11238086311105457,0,0.001783166904422262,False,13,True
+3,shift,13,Global min–max,0.4152202953225017,1,0.0,False,12,True
+3,shift,13,Median extrema,0.006183452087573056,1,0.0,False,12,True
+3,shift,13,Regularized median,0.006183452087573056,1,0.0,False,12,True
+3,shift,13,Pooled quantiles,0.4916398600221114,0,0.05295075358183965,False,12,True
+3,shift,13,Median local quantiles,0.10320845608857557,0,0.01193791478012779,False,12,True
+3,shift,14,Global min–max,0.4164592758602129,1,0.0,False,12,True
+3,shift,14,Median extrema,0.010833989276567712,1,0.0,False,12,True
+3,shift,14,Regularized median,0.010833989276567712,1,0.0,False,12,True
+3,shift,14,Pooled quantiles,0.48693262009475474,1,0.0,False,12,True
+3,shift,14,Median local quantiles,0.09394234177923341,1,0.0,False,12,True
+3,shift,15,Global min–max,0.3795432240761256,1,0.0,False,12,True
+3,shift,15,Median extrema,0.016670344113697815,1,0.0,False,12,True
+3,shift,15,Regularized median,0.016670344113697815,1,0.0,False,12,True
+3,shift,15,Pooled quantiles,0.4644579222800482,1,0.0,False,12,True
+3,shift,15,Median local quantiles,0.12150749078751495,1,0.0,False,12,True
+3,shift,16,Global min–max,0.34494894265943365,1,0.0,False,12,True
+3,shift,16,Median extrema,0.018299089547447037,1,0.0,False,12,True
+3,shift,16,Regularized median,0.018299089547447037,1,0.0,False,12,True
+3,shift,16,Pooled quantiles,0.41326651375025664,1,0.0,False,12,True
+3,shift,16,Median local quantiles,0.10504608760337605,1,0.0,False,12,True
+3,shift,17,Global min–max,0.3424112220999483,1,0.0,False,12,True
+3,shift,17,Median extrema,0.01368970999599424,1,0.0,False,12,True
+3,shift,17,Regularized median,0.01368970999599424,1,0.0,False,12,True
+3,shift,17,Pooled quantiles,0.38603736545396633,1,0.0,False,12,True
+3,shift,17,Median local quantiles,0.07620585868191715,1,0.0,False,12,True
+3,shift,18,Global min–max,0.34299659269328703,1,0.0,False,12,True
+3,shift,18,Median extrema,0.009457604053988041,1,0.0,False,12,True
+3,shift,18,Regularized median,0.009457604053988041,1,0.0,False,12,True
+3,shift,18,Pooled quantiles,0.41534014466059216,1,0.0,False,12,True
+3,shift,18,Median local quantiles,0.14859927848980656,0,0.04481920140954038,False,12,True
+3,shift,19,Global min–max,0.2768134038488983,1,0.0,False,12,True
+3,shift,19,Median extrema,0.012209065024264715,1,0.0,False,13,True
+3,shift,19,Regularized median,0.012209065024264715,1,0.0,False,13,True
+3,shift,19,Pooled quantiles,0.2991035061514939,1,0.0,False,12,True
+3,shift,19,Median local quantiles,0.07666726291021929,1,0.0,False,13,True
+3,shift,20,Global min–max,0.23667237110686853,1,0.0,False,12,True
+3,shift,20,Median extrema,0.010291095778323765,1,0.0,False,13,True
+3,shift,20,Regularized median,0.010291095778323765,1,0.0,False,13,True
+3,shift,20,Pooled quantiles,0.25426280417679575,1,0.0,False,12,True
+3,shift,20,Median local quantiles,0.1024043180697057,1,0.0,False,13,True
+3,shift,21,Global min–max,0.3499822595545036,1,0.0,False,12,True
+3,shift,21,Median extrema,0.014158085359214787,1,0.0,False,12,True
+3,shift,21,Regularized median,0.014158085359214787,1,0.0,False,12,True
+3,shift,21,Pooled quantiles,0.3887163131796388,1,0.0,False,12,True
+3,shift,21,Median local quantiles,0.08925965737008291,1,0.0,False,12,True
+3,shift,22,Global min–max,0.39949891685081584,1,0.0,False,12,True
+3,shift,22,Median extrema,0.011773372222757731,1,0.0,False,12,True
+3,shift,22,Regularized median,0.011773372222757731,1,0.0,False,12,True
+3,shift,22,Pooled quantiles,0.48172533226466785,0,0.07248411559745846,False,12,True
+3,shift,22,Median local quantiles,0.09853540626920385,1,0.0,False,12,True
+3,shift,23,Global min–max,0.3334208411793327,1,0.0,False,12,True
+3,shift,23,Median extrema,0.017338040149340764,1,0.0,False,13,True
+3,shift,23,Regularized median,0.017338040149340764,1,0.0,False,13,True
+3,shift,23,Pooled quantiles,0.37673046755983275,1,0.0,False,12,True
+3,shift,23,Median local quantiles,0.07941248475480817,1,0.0,False,13,True
+3,shift,24,Global min–max,0.34980167937310874,0,0.024418604651162787,False,12,True
+3,shift,24,Median extrema,0.006890357399282893,1,0.0,False,12,True
+3,shift,24,Regularized median,0.006890357399282893,1,0.0,False,12,True
+3,shift,24,Pooled quantiles,0.40065152195487314,0,0.024418604651162787,False,12,True
+3,shift,24,Median local quantiles,0.09486683232018202,1,0.0,False,12,True
+3,shift,25,Global min–max,0.4015606177171405,1,0.0,False,11,True
+3,shift,25,Median extrema,0.016772053830950963,1,0.0,False,12,True
+3,shift,25,Regularized median,0.016772053830950963,1,0.0,False,12,True
+3,shift,25,Pooled quantiles,0.524542011495854,0,0.005847953216374338,False,12,True
+3,shift,25,Median local quantiles,0.1755546050968307,0,0.06783625730994149,False,12,True
+3,shift,26,Global min–max,0.2907640239225792,1,0.0,False,12,True
+3,shift,26,Median extrema,0.006067962094312934,1,0.0,False,13,True
+3,shift,26,Regularized median,0.006067962094312934,1,0.0,False,13,True
+3,shift,26,Pooled quantiles,0.3162288630263005,1,0.0,False,12,True
+3,shift,26,Median local quantiles,0.12015069920810839,1,0.0,False,13,True
+3,shift,27,Global min–max,0.25822419401312535,1,0.0,False,12,True
+3,shift,27,Median extrema,0.014677539671531873,1,0.0,False,13,True
+3,shift,27,Regularized median,0.014677539671531873,1,0.0,False,13,True
+3,shift,27,Pooled quantiles,0.28492015952745653,1,0.0,False,12,True
+3,shift,27,Median local quantiles,0.12800888221934065,1,0.0,False,13,True
+3,shift,28,Global min–max,0.405536714847148,1,0.0,False,12,True
+3,shift,28,Median extrema,0.004590167071472999,1,0.0,False,12,True
+3,shift,28,Regularized median,0.004590167071472999,1,0.0,False,12,True
+3,shift,28,Pooled quantiles,0.499178535495009,1,0.0,False,12,True
+3,shift,28,Median local quantiles,0.1353888204732626,1,0.0,False,12,True
+3,shift,29,Global min–max,0.36833538984389524,1,0.0,False,12,True
+3,shift,29,Median extrema,0.008547605538039512,1,0.0,False,12,True
+3,shift,29,Regularized median,0.008547605538039512,1,0.0,False,12,True
+3,shift,29,Pooled quantiles,0.4559592643167303,0,0.09785322557367579,False,12,True
+3,shift,29,Median local quantiles,0.10350443358462562,1,0.0,False,12,True
+3,collapse,0,Global min–max,0.018651463910092238,1,0.0,False,11,True
+3,collapse,0,Median extrema,0.01823345542652557,1,0.0,False,12,True
+3,collapse,0,Regularized median,0.01823345542652557,1,0.0,False,12,True
+3,collapse,0,Pooled quantiles,0.09205684445743036,0,0.010686785408726862,False,12,True
+3,collapse,0,Median local quantiles,0.08418781669554266,0,0.010686785408726862,False,12,True
+3,collapse,1,Global min–max,0.014452555805775478,0,0.0066937604590007055,False,11,True
+3,collapse,1,Median extrema,0.015255285682377856,0,0.0066937604590007055,False,12,True
+3,collapse,1,Regularized median,0.015255285682377856,0,0.0066937604590007055,False,12,True
+3,collapse,1,Pooled quantiles,0.1106612123679503,0,0.0066937604590007055,False,12,True
+3,collapse,1,Median local quantiles,0.09435898913897071,0,0.0066937604590007055,False,12,True
+3,collapse,2,Global min–max,0.013383540192430873,1,0.0,False,11,True
+3,collapse,2,Median extrema,0.013448566835770856,1,0.0,False,11,True
+3,collapse,2,Regularized median,0.013448566835770856,1,0.0,False,11,True
+3,collapse,2,Pooled quantiles,0.1330111828577635,1,0.0,False,12,True
+3,collapse,2,Median local quantiles,0.12458379540190602,1,0.0,False,12,True
+3,collapse,3,Global min–max,0.010577135100367155,1,0.0,False,12,True
+3,collapse,3,Median extrema,0.010886394145607993,1,0.0,False,12,True
+3,collapse,3,Regularized median,0.010886394145607993,1,0.0,False,12,True
+3,collapse,3,Pooled quantiles,0.15168344182253463,0,0.0017144832353958167,False,12,True
+3,collapse,3,Median local quantiles,0.12760574766799343,0,0.0017144832353958167,False,12,True
+3,collapse,4,Global min–max,0.01889659701291582,1,0.0,False,11,True
+3,collapse,4,Median extrema,0.018835181915045986,1,0.0,False,11,True
+3,collapse,4,Regularized median,0.018835181915045986,1,0.0,False,11,True
+3,collapse,4,Pooled quantiles,0.11257591804943884,0,0.031228268610447807,False,12,True
+3,collapse,4,Median local quantiles,0.10640833037841063,0,0.031228268610447807,False,12,True
+3,collapse,5,Global min–max,0.01679251444769366,1,0.0,False,11,True
+3,collapse,5,Median extrema,0.017813453207574242,1,0.0,False,11,True
+3,collapse,5,Regularized median,0.017813453207574242,1,0.0,False,11,True
+3,collapse,5,Pooled quantiles,0.12111404568778347,1,0.0,False,12,True
+3,collapse,5,Median local quantiles,0.13626987860675913,1,0.0,False,12,True
+3,collapse,6,Global min–max,0.010012821786925093,1,0.0,False,12,True
+3,collapse,6,Median extrema,0.007996141405541573,1,0.0,False,12,True
+3,collapse,6,Regularized median,0.007996141405541573,1,0.0,False,12,True
+3,collapse,6,Pooled quantiles,0.12000555573918113,0,0.03868213941535496,False,12,True
+3,collapse,6,Median local quantiles,0.09706856506027846,0,0.03868213941535496,False,12,True
+3,collapse,7,Global min–max,0.014933219116660753,1,0.0,False,11,True
+3,collapse,7,Median extrema,0.015255224937096358,1,0.0,False,11,True
+3,collapse,7,Regularized median,0.015255224937096358,1,0.0,False,11,True
+3,collapse,7,Pooled quantiles,0.1043572810745523,1,0.0,False,12,True
+3,collapse,7,Median local quantiles,0.08824785940394209,1,0.0,False,12,True
+3,collapse,8,Global min–max,0.012379416831439656,1,0.0,False,11,True
+3,collapse,8,Median extrema,0.011488113943810723,1,0.0,False,11,True
+3,collapse,8,Regularized median,0.011488113943810723,1,0.0,False,11,True
+3,collapse,8,Pooled quantiles,0.09399552555856472,1,0.0,False,12,True
+3,collapse,8,Median local quantiles,0.08227101466156043,1,0.0,False,12,True
+3,collapse,9,Global min–max,0.019754379137701658,1,0.0,False,12,True
+3,collapse,9,Median extrema,0.019715450068106433,1,0.0,False,12,True
+3,collapse,9,Regularized median,0.019715450068106433,1,0.0,False,12,True
+3,collapse,9,Pooled quantiles,0.10085914998593053,1,0.0,False,12,True
+3,collapse,9,Median local quantiles,0.08895029381147472,1,0.0,False,12,True
+3,collapse,10,Global min–max,0.014306425353104077,1,0.0,False,11,True
+3,collapse,10,Median extrema,0.014579961937682616,1,0.0,False,11,True
+3,collapse,10,Regularized median,0.014579961937682616,1,0.0,False,11,True
+3,collapse,10,Pooled quantiles,0.11481824725345195,1,0.0,False,12,True
+3,collapse,10,Median local quantiles,0.13631559859051545,1,0.0,False,12,True
+3,collapse,11,Global min–max,0.009057770415382716,1,0.0,False,11,True
+3,collapse,11,Median extrema,0.007084451134698962,1,0.0,False,11,True
+3,collapse,11,Regularized median,0.007084451134698962,1,0.0,False,11,True
+3,collapse,11,Pooled quantiles,0.1431392336391896,1,0.0,False,12,True
+3,collapse,11,Median local quantiles,0.11129441903674674,1,0.0,False,12,True
+3,collapse,12,Global min–max,0.023494068190323743,1,0.0,False,11,True
+3,collapse,12,Median extrema,0.02410357500723983,1,0.0,False,12,True
+3,collapse,12,Regularized median,0.02410357500723983,1,0.0,False,12,True
+3,collapse,12,Pooled quantiles,0.13690761290582365,0,0.0250136148464664,False,12,True
+3,collapse,12,Median local quantiles,0.1126310650931978,0,0.0250136148464664,False,12,True
+3,collapse,13,Global min–max,0.014218988540007608,1,0.0,False,11,True
+3,collapse,13,Median extrema,0.01447771622727702,1,0.0,False,11,True
+3,collapse,13,Regularized median,0.01447771622727702,1,0.0,False,11,True
+3,collapse,13,Pooled quantiles,0.11065051887954565,1,0.0,False,11,True
+3,collapse,13,Median local quantiles,0.09481246770717187,1,0.0,False,11,True
+3,collapse,14,Global min–max,0.010080610207362334,1,0.0,False,11,True
+3,collapse,14,Median extrema,0.009709503050812477,1,0.0,False,12,True
+3,collapse,14,Regularized median,0.009709503050812477,1,0.0,False,12,True
+3,collapse,14,Pooled quantiles,0.09666826998915097,1,0.0,False,13,True
+3,collapse,14,Median local quantiles,0.13203729350380633,1,0.0,False,12,True
+3,collapse,15,Global min–max,0.019180337831641938,1,0.0,False,11,True
+3,collapse,15,Median extrema,0.018672444483330303,1,0.0,False,11,True
+3,collapse,15,Regularized median,0.018672444483330303,1,0.0,False,11,True
+3,collapse,15,Pooled quantiles,0.09338363996431269,1,0.0,False,12,True
+3,collapse,15,Median local quantiles,0.08537895662720121,1,0.0,False,12,True
+3,collapse,16,Global min–max,0.014932947494455813,1,0.0,False,11,True
+3,collapse,16,Median extrema,0.011934183176545531,1,0.0,False,11,True
+3,collapse,16,Regularized median,0.011934183176545531,1,0.0,False,11,True
+3,collapse,16,Pooled quantiles,0.11007607833559979,1,0.0,False,11,True
+3,collapse,16,Median local quantiles,0.09058585594958385,1,0.0,False,11,True
+3,collapse,17,Global min–max,0.017874624849319665,1,0.0,False,11,True
+3,collapse,17,Median extrema,0.018203007279164875,1,0.0,False,12,True
+3,collapse,17,Regularized median,0.018203007279164875,1,0.0,False,12,True
+3,collapse,17,Pooled quantiles,0.14468021350271051,0,0.001783166904422262,False,12,True
+3,collapse,17,Median local quantiles,0.13454511669268973,0,0.001783166904422262,False,12,True
+3,collapse,18,Global min–max,0.023944848722207392,1,0.0,False,12,True
+3,collapse,18,Median extrema,0.024357058823062668,1,0.0,False,12,True
+3,collapse,18,Regularized median,0.024357058823062668,1,0.0,False,12,True
+3,collapse,18,Pooled quantiles,0.11505943329576805,0,0.028442794728803372,False,12,True
+3,collapse,18,Median local quantiles,0.0941923240839108,0,0.007446808510638364,False,12,True
+3,collapse,19,Global min–max,0.007733515247634466,1,0.0,False,12,True
+3,collapse,19,Median extrema,0.007352826669145782,0,0.00021919396684776105,False,12,True
+3,collapse,19,Regularized median,0.007352826669145782,0,0.00021919396684776105,False,12,True
+3,collapse,19,Pooled quantiles,0.1310984337150026,0,0.05518995420076578,False,12,True
+3,collapse,19,Median local quantiles,0.10613211750591205,0,0.05518995420076578,False,12,True
+3,collapse,20,Global min–max,0.01882757292294806,1,0.0,False,11,True
+3,collapse,20,Median extrema,0.019414077939532776,1,0.0,False,11,True
+3,collapse,20,Regularized median,0.019414077939532776,1,0.0,False,11,True
+3,collapse,20,Pooled quantiles,0.1680511227351345,0,0.05174512987012986,False,11,True
+3,collapse,20,Median local quantiles,0.14863352368191055,0,0.05174512987012986,False,11,True
+3,collapse,21,Global min–max,0.013919804766465376,1,0.0,False,12,True
+3,collapse,21,Median extrema,0.013216960363967151,1,0.0,False,12,True
+3,collapse,21,Regularized median,0.013216960363967151,1,0.0,False,12,True
+3,collapse,21,Pooled quantiles,0.0930046066136598,1,0.0,False,12,True
+3,collapse,21,Median local quantiles,0.08419279331549902,1,0.0,False,12,True
+3,collapse,22,Global min–max,0.013768994038279431,1,0.0,False,11,True
+3,collapse,22,Median extrema,0.013051007844359823,1,0.0,False,12,True
+3,collapse,22,Regularized median,0.013051007844359823,1,0.0,False,12,True
+3,collapse,22,Pooled quantiles,0.17156204173192896,1,0.0,False,12,True
+3,collapse,22,Median local quantiles,0.16484858684537146,1,0.0,False,12,True
+3,collapse,23,Global min–max,0.021081507914238462,1,0.0,False,12,True
+3,collapse,23,Median extrema,0.02197879742474804,1,0.0,False,12,True
+3,collapse,23,Regularized median,0.02197879742474804,1,0.0,False,12,True
+3,collapse,23,Pooled quantiles,0.08543442938845065,1,0.0,False,12,True
+3,collapse,23,Median local quantiles,0.1065281299999966,1,0.0,False,12,True
+3,collapse,24,Global min–max,0.017112350706328074,1,0.0,False,11,True
+3,collapse,24,Median extrema,0.01743711200348239,1,0.0,False,12,True
+3,collapse,24,Regularized median,0.01743711200348239,1,0.0,False,12,True
+3,collapse,24,Pooled quantiles,0.10734395732531662,1,0.0,False,13,True
+3,collapse,24,Median local quantiles,0.11748064871449417,1,0.0,False,13,True
+3,collapse,25,Global min–max,0.005867299824835389,1,0.0,False,11,True
+3,collapse,25,Median extrema,0.005801684108053114,1,0.0,False,11,True
+3,collapse,25,Regularized median,0.005801684108053114,1,0.0,False,11,True
+3,collapse,25,Pooled quantiles,0.12031721666682674,1,0.0,False,12,True
+3,collapse,25,Median local quantiles,0.10591741614497956,1,0.0,False,12,True
+3,collapse,26,Global min–max,0.01832394443114823,1,0.0,False,12,True
+3,collapse,26,Median extrema,0.018427038202989833,1,0.0,False,12,True
+3,collapse,26,Regularized median,0.018427038202989833,1,0.0,False,12,True
+3,collapse,26,Pooled quantiles,0.10911197023931798,1,0.0,False,12,True
+3,collapse,26,Median local quantiles,0.12457341054848092,1,0.0,False,12,True
+3,collapse,27,Global min–max,0.007244684476649683,1,0.0,False,12,True
+3,collapse,27,Median extrema,0.005774987146627119,1,0.0,False,12,True
+3,collapse,27,Regularized median,0.005774987146627119,1,0.0,False,12,True
+3,collapse,27,Pooled quantiles,0.14233679361705717,1,0.0,False,12,True
+3,collapse,27,Median local quantiles,0.10459300192292786,1,0.0,False,12,True
+3,collapse,28,Global min–max,0.007814398177614403,1,0.0,False,11,True
+3,collapse,28,Median extrema,0.007877458663605464,1,0.0,False,11,True
+3,collapse,28,Regularized median,0.007877458663605464,1,0.0,False,11,True
+3,collapse,28,Pooled quantiles,0.15350695905555115,0,0.050820256776034245,False,12,True
+3,collapse,28,Median local quantiles,0.1432151775394908,0,0.050820256776034245,False,12,True
+3,collapse,29,Global min–max,0.018870732399787243,1,0.0,False,12,True
+3,collapse,29,Median extrema,0.018363071612350994,1,0.0,False,12,True
+3,collapse,29,Regularized median,0.018363071612350994,1,0.0,False,12,True
+3,collapse,29,Pooled quantiles,0.09232012052040435,0,0.0034991423670668598,False,12,True
+3,collapse,29,Median local quantiles,0.08203789366485673,0,0.0034991423670668598,False,12,True
+7,clean,0,Global min–max,0.018606124841493085,1,0.0,False,6,True
+7,clean,0,Median extrema,0.014846595287333886,1,0.0,False,6,True
+7,clean,0,Regularized median,0.014846595287333886,1,0.0,False,6,True
+7,clean,0,Pooled quantiles,0.13052233573004945,1,0.0,False,7,True
+7,clean,0,Median local quantiles,0.1377476445659591,1,0.0,False,7,True
+7,clean,1,Global min–max,0.018460347326439475,1,0.0,False,6,True
+7,clean,1,Median extrema,0.014840057288139216,1,0.0,False,6,True
+7,clean,1,Regularized median,0.014840057288139216,1,0.0,False,6,True
+7,clean,1,Pooled quantiles,0.10183060597604773,1,0.0,False,11,True
+7,clean,1,Median local quantiles,0.10605048571853096,1,0.0,False,11,True
+7,clean,2,Global min–max,0.020794097557648286,1,0.0,False,7,True
+7,clean,2,Median extrema,0.01639671522601241,1,0.0,False,7,True
+7,clean,2,Regularized median,0.01639671522601241,1,0.0,False,7,True
+7,clean,2,Pooled quantiles,0.1074308898599585,0,0.03209360234963607,False,9,True
+7,clean,2,Median local quantiles,0.11717539579805451,0,0.03209360234963607,False,9,True
+7,clean,3,Global min–max,0.022295288774575886,1,0.0,False,7,True
+7,clean,3,Median extrema,0.01998876307766592,1,0.0,False,7,True
+7,clean,3,Regularized median,0.01998876307766592,1,0.0,False,7,True
+7,clean,3,Pooled quantiles,0.10206279420661139,1,0.0,False,9,True
+7,clean,3,Median local quantiles,0.11220073737436426,1,0.0,False,10,True
+7,clean,4,Global min–max,0.024238264402950786,1,0.0,False,7,True
+7,clean,4,Median extrema,0.01811011653668347,1,0.0,False,7,True
+7,clean,4,Regularized median,0.01811011653668347,1,0.0,False,7,True
+7,clean,4,Pooled quantiles,0.10073073113973254,1,0.0,False,9,True
+7,clean,4,Median local quantiles,0.1108244268848441,1,0.0,False,10,True
+7,clean,5,Global min–max,0.027051612358690146,1,0.0,False,7,True
+7,clean,5,Median extrema,0.023032202603321113,1,0.0,False,7,True
+7,clean,5,Regularized median,0.023032202603321113,1,0.0,False,7,True
+7,clean,5,Pooled quantiles,0.08730889974093102,1,0.0,False,9,True
+7,clean,5,Median local quantiles,0.099764305497842,1,0.0,False,10,True
+7,clean,6,Global min–max,0.021631009200064003,1,0.0,False,7,True
+7,clean,6,Median extrema,0.017652228817789266,1,0.0,False,7,True
+7,clean,6,Regularized median,0.017652228817789266,1,0.0,False,7,True
+7,clean,6,Pooled quantiles,0.14236002355232646,1,0.0,False,11,True
+7,clean,6,Median local quantiles,0.14363943674575716,0,0.06397477531044891,False,11,True
+7,clean,7,Global min–max,0.02045499375950605,1,0.0,False,7,True
+7,clean,7,Median extrema,0.017471107645394206,1,0.0,False,8,True
+7,clean,7,Regularized median,0.017471107645394206,1,0.0,False,8,True
+7,clean,7,Pooled quantiles,0.08775624573397592,0,0.029163853028798425,False,9,True
+7,clean,7,Median local quantiles,0.09300419150304176,0,0.029163853028798425,False,10,True
+7,clean,8,Global min–max,0.02279349279006654,1,0.0,False,8,True
+7,clean,8,Median extrema,0.01899678299445524,1,0.0,False,8,True
+7,clean,8,Regularized median,0.01899678299445524,1,0.0,False,8,True
+7,clean,8,Pooled quantiles,0.0849298890719427,1,0.0,False,11,True
+7,clean,8,Median local quantiles,0.09270547499045573,1,0.0,False,11,True
+7,clean,9,Global min–max,0.025001812043333415,1,0.0,False,7,True
+7,clean,9,Median extrema,0.021209501813350275,1,0.0,False,7,True
+7,clean,9,Regularized median,0.021209501813350275,1,0.0,False,7,True
+7,clean,9,Pooled quantiles,0.0897009090964368,1,0.0,False,8,True
+7,clean,9,Median local quantiles,0.09785748370551933,1,0.0,False,8,True
+7,clean,10,Global min–max,0.02262873704689157,1,0.0,False,7,True
+7,clean,10,Median extrema,0.016640987865261154,1,0.0,False,7,True
+7,clean,10,Regularized median,0.016640987865261154,1,0.0,False,7,True
+7,clean,10,Pooled quantiles,0.08280619644774156,0,0.03264462809917354,False,9,True
+7,clean,10,Median local quantiles,0.09413139366812119,0,0.03264462809917354,False,9,True
+7,clean,11,Global min–max,0.022013588324993717,1,0.0,False,6,True
+7,clean,11,Median extrema,0.015369519746303986,1,0.0,False,6,True
+7,clean,11,Regularized median,0.015369519746303986,1,0.0,False,6,True
+7,clean,11,Pooled quantiles,0.08615141858296958,1,0.0,False,7,True
+7,clean,11,Median local quantiles,0.09384380263551718,1,0.0,False,7,True
+7,clean,12,Global min–max,0.02522529244650352,0,0.0,False,7,True
+7,clean,12,Median extrema,0.01999003194910801,0,0.0,False,7,True
+7,clean,12,Regularized median,0.01999003194910801,0,0.0,False,7,True
+7,clean,12,Pooled quantiles,0.13553181873880296,0,0.003575647432984941,False,8,True
+7,clean,12,Median local quantiles,0.1436382239559261,0,0.003575647432984941,False,9,True
+7,clean,13,Global min–max,0.021258760067630243,1,0.0,False,6,True
+7,clean,13,Median extrema,0.014570834837327781,1,0.0,False,7,True
+7,clean,13,Regularized median,0.014570834837327781,1,0.0,False,7,True
+7,clean,13,Pooled quantiles,0.0998807556181657,1,0.0,False,8,True
+7,clean,13,Median local quantiles,0.10457189769011492,1,0.0,False,8,True
+7,clean,14,Global min–max,0.023114570737715202,1,0.0,False,7,True
+7,clean,14,Median extrema,0.016913361175302885,1,0.0,False,7,True
+7,clean,14,Regularized median,0.016913361175302885,1,0.0,False,7,True
+7,clean,14,Pooled quantiles,0.07187910873157478,0,0.020989693446088795,False,9,True
+7,clean,14,Median local quantiles,0.0787597903103484,1,0.0,False,8,True
+7,clean,15,Global min–max,0.022308991575729995,1,0.0,False,6,True
+7,clean,15,Median extrema,0.013984807410050568,1,0.0,False,6,True
+7,clean,15,Regularized median,0.013984807410050568,1,0.0,False,6,True
+7,clean,15,Pooled quantiles,0.11715388821069704,0,0.034798534798534814,False,8,True
+7,clean,15,Median local quantiles,0.12182209385022605,0,0.034798534798534814,False,8,True
+7,clean,16,Global min–max,0.024837689638990468,1,0.0,False,9,True
+7,clean,16,Median extrema,0.02118918887216005,1,0.0,False,9,True
+7,clean,16,Regularized median,0.02118918887216005,1,0.0,False,9,True
+7,clean,16,Pooled quantiles,0.11823498850214374,0,0.001783166904422262,False,12,True
+7,clean,16,Median local quantiles,0.13288946455164205,0,0.001783166904422262,False,12,True
+7,clean,17,Global min–max,0.028246977685931783,1,0.0,False,7,True
+7,clean,17,Median extrema,0.01963342541114407,1,0.0,False,8,True
+7,clean,17,Regularized median,0.01963342541114407,1,0.0,False,8,True
+7,clean,17,Pooled quantiles,0.09753159855968078,1,0.0,False,11,True
+7,clean,17,Median local quantiles,0.10590764532950186,1,0.0,False,11,True
+7,clean,18,Global min–max,0.020976946943849845,1,0.0,False,7,True
+7,clean,18,Median extrema,0.017896480272929494,1,0.0,False,7,True
+7,clean,18,Regularized median,0.017896480272929494,1,0.0,False,7,True
+7,clean,18,Pooled quantiles,0.1050432633957582,1,0.0,False,11,True
+7,clean,18,Median local quantiles,0.1196275430226144,1,0.0,False,11,True
+7,clean,19,Global min–max,0.021807176474992866,0,0.002157217782217835,False,8,True
+7,clean,19,Median extrema,0.015407459346464609,1,0.0,False,9,True
+7,clean,19,Regularized median,0.015407459346464609,1,0.0,False,9,True
+7,clean,19,Pooled quantiles,0.1321681716581503,0,0.002157217782217835,False,13,True
+7,clean,19,Median local quantiles,0.1395514777021455,0,0.002157217782217835,False,13,True
+7,clean,20,Global min–max,0.020148461549414843,1,0.0,False,6,True
+7,clean,20,Median extrema,0.014397260160155705,1,0.0,False,7,True
+7,clean,20,Regularized median,0.014397260160155705,1,0.0,False,7,True
+7,clean,20,Pooled quantiles,0.08072010602192284,1,0.0,False,9,True
+7,clean,20,Median local quantiles,0.0942859926982007,1,0.0,False,10,True
+7,clean,21,Global min–max,0.022761016551834542,0,0.004135338345864631,False,7,True
+7,clean,21,Median extrema,0.017357945725113587,1,0.0,False,7,True
+7,clean,21,Regularized median,0.017357945725113587,1,0.0,False,7,True
+7,clean,21,Pooled quantiles,0.08760930839896917,1,0.0,False,9,True
+7,clean,21,Median local quantiles,0.09233689601942965,1,0.0,False,9,True
+7,clean,22,Global min–max,0.01883616141611924,1,0.0,False,6,True
+7,clean,22,Median extrema,0.014261480080920921,1,0.0,False,6,True
+7,clean,22,Regularized median,0.014261480080920921,1,0.0,False,6,True
+7,clean,22,Pooled quantiles,0.12242122819995481,1,0.0,False,9,True
+7,clean,22,Median local quantiles,0.12692304610857827,1,0.0,False,9,True
+7,clean,23,Global min–max,0.020592397921798608,1,0.0,False,6,True
+7,clean,23,Median extrema,0.015424364961054126,1,0.0,False,6,True
+7,clean,23,Regularized median,0.015424364961054126,1,0.0,False,6,True
+7,clean,23,Pooled quantiles,0.09568719050261122,0,0.04774875295353104,False,10,True
+7,clean,23,Median local quantiles,0.10909964264888646,0,0.04774875295353104,False,10,True
+7,clean,24,Global min–max,0.02299510274981647,1,0.0,False,7,True
+7,clean,24,Median extrema,0.01709653755686614,1,0.0,False,7,True
+7,clean,24,Regularized median,0.01709653755686614,1,0.0,False,7,True
+7,clean,24,Pooled quantiles,0.09378261261418953,1,0.0,False,8,True
+7,clean,24,Median local quantiles,0.09839165623028635,1,0.0,False,8,True
+7,clean,25,Global min–max,0.022734770982693574,1,0.0,False,7,True
+7,clean,25,Median extrema,0.018967554528640955,1,0.0,False,8,True
+7,clean,25,Regularized median,0.018967554528640955,1,0.0,False,8,True
+7,clean,25,Pooled quantiles,0.07274487723996315,1,0.0,False,9,True
+7,clean,25,Median local quantiles,0.0793544606168024,1,0.0,False,10,True
+7,clean,26,Global min–max,0.02280030275038522,1,0.0,False,7,True
+7,clean,26,Median extrema,0.01809658935228248,1,0.0,False,7,True
+7,clean,26,Regularized median,0.01809658935228248,1,0.0,False,7,True
+7,clean,26,Pooled quantiles,0.09389658723924361,1,0.0,False,9,True
+7,clean,26,Median local quantiles,0.10099323458092949,1,0.0,False,9,True
+7,clean,27,Global min–max,0.025930536379062823,1,0.0,False,7,True
+7,clean,27,Median extrema,0.019755499227093548,1,0.0,False,7,True
+7,clean,27,Regularized median,0.019755499227093548,1,0.0,False,7,True
+7,clean,27,Pooled quantiles,0.0788093360162578,1,0.0,False,9,True
+7,clean,27,Median local quantiles,0.09407515029349935,1,0.0,False,10,True
+7,clean,28,Global min–max,0.024804415219924547,1,0.0,False,6,True
+7,clean,28,Median extrema,0.01829234435026477,1,0.0,False,6,True
+7,clean,28,Regularized median,0.01829234435026477,1,0.0,False,6,True
+7,clean,28,Pooled quantiles,0.08666696340209076,1,0.0,False,8,True
+7,clean,28,Median local quantiles,0.09259294354996227,1,0.0,False,8,True
+7,clean,29,Global min–max,0.028567852400282086,1,0.0,False,8,True
+7,clean,29,Median extrema,0.022958636486127882,1,0.0,False,9,True
+7,clean,29,Regularized median,0.022958636486127882,1,0.0,False,9,True
+7,clean,29,Pooled quantiles,0.09782139094122816,1,0.0,False,11,True
+7,clean,29,Median local quantiles,0.09819470816925205,1,0.0,False,11,True
+7,spike,0,Global min–max,0.2290962098325948,1,0.0,False,10,True
+7,spike,0,Median extrema,0.023246449791194113,1,0.0,False,14,True
+7,spike,0,Regularized median,0.023246449791194113,1,0.0,False,14,True
+7,spike,0,Pooled quantiles,0.10141836345750771,1,0.0,False,15,True
+7,spike,0,Median local quantiles,0.10507633042838967,1,0.0,False,16,True
+7,spike,1,Global min–max,0.35217415475816966,0,0.18160919540229892,False,12,True
+7,spike,1,Median extrema,0.014580571182245166,1,0.0,False,12,True
+7,spike,1,Regularized median,0.014580571182245166,1,0.0,False,12,True
+7,spike,1,Pooled quantiles,0.12379265574775876,1,0.0,False,12,True
+7,spike,1,Median local quantiles,0.13621086833373633,1,0.0,False,13,True
+7,spike,2,Global min–max,0.2663770203314756,0,0.003566333808844524,False,12,True
+7,spike,2,Median extrema,0.014138688728250344,1,0.0,False,11,True
+7,spike,2,Regularized median,0.014138688728250344,1,0.0,False,11,True
+7,spike,2,Pooled quantiles,0.09959600949561308,0,0.005349500713266786,False,12,True
+7,spike,2,Median local quantiles,0.10197348123423051,0,0.005349500713266786,False,12,True
+7,spike,3,Global min–max,0.22787716031208427,1,0.0,False,11,True
+7,spike,3,Median extrema,0.024832134248100848,1,0.0,False,13,True
+7,spike,3,Regularized median,0.024832134248100848,1,0.0,False,13,True
+7,spike,3,Pooled quantiles,0.07932115226441798,1,0.0,False,15,True
+7,spike,3,Median local quantiles,0.08576688460046192,1,0.0,False,15,True
+7,spike,4,Global min–max,0.3082510371355837,1,0.0,False,12,True
+7,spike,4,Median extrema,0.015220381273653095,1,0.0,False,12,True
+7,spike,4,Regularized median,0.015220381273653095,1,0.0,False,12,True
+7,spike,4,Pooled quantiles,0.11354076445629825,1,0.0,False,12,True
+7,spike,4,Median local quantiles,0.12259842787367643,1,0.0,False,12,True
+7,spike,5,Global min–max,0.3050181876617973,0,0.0785880008734578,False,11,True
+7,spike,5,Median extrema,0.009536859752836706,1,0.0,False,12,True
+7,spike,5,Regularized median,0.009536859752836706,1,0.0,False,12,True
+7,spike,5,Pooled quantiles,0.0758454200026888,1,0.0,False,12,True
+7,spike,5,Median local quantiles,0.07794770076941962,1,0.0,False,13,True
+7,spike,6,Global min–max,0.30005594252750123,0,0.08519103489771357,False,12,True
+7,spike,6,Median extrema,0.023036966688523865,1,0.0,False,13,True
+7,spike,6,Regularized median,0.023036966688523865,1,0.0,False,13,True
+7,spike,6,Pooled quantiles,0.0704504687853941,1,0.0,False,14,True
+7,spike,6,Median local quantiles,0.07360094937297083,1,0.0,False,14,True
+7,spike,7,Global min–max,0.22684804509217035,0,0.10880634825157018,False,10,True
+7,spike,7,Median extrema,0.013672842324875062,1,0.0,False,12,True
+7,spike,7,Regularized median,0.013672842324875062,1,0.0,False,12,True
+7,spike,7,Pooled quantiles,0.12532768823619614,0,0.011000705618341461,False,13,True
+7,spike,7,Median local quantiles,0.12833498310954766,0,0.011000705618341461,False,13,True
+7,spike,8,Global min–max,0.2213102258603969,0,0.03333333333333327,False,10,True
+7,spike,8,Median extrema,0.020396695456378948,1,0.0,False,12,True
+7,spike,8,Regularized median,0.020396695456378948,1,0.0,False,12,True
+7,spike,8,Pooled quantiles,0.07343221789311155,1,0.0,False,13,True
+7,spike,8,Median local quantiles,0.08178884406077123,1,0.0,False,12,True
+7,spike,9,Global min–max,0.26981752791792435,0,0.11080586080586083,False,10,True
+7,spike,9,Median extrema,0.013351494184620791,1,0.0,False,12,True
+7,spike,9,Regularized median,0.013351494184620791,1,0.0,False,12,True
+7,spike,9,Pooled quantiles,0.1364706989796166,1,0.0,False,13,True
+7,spike,9,Median local quantiles,0.14330617571982032,1,0.0,False,13,True
+7,spike,10,Global min–max,0.29608921155483486,1,0.0,False,11,True
+7,spike,10,Median extrema,0.016374522819542797,1,0.0,False,12,True
+7,spike,10,Regularized median,0.016374522819542797,1,0.0,False,12,True
+7,spike,10,Pooled quantiles,0.115723235017249,1,0.0,False,15,True
+7,spike,10,Median local quantiles,0.13275145855241588,1,0.0,False,16,True
+7,spike,11,Global min–max,0.21608135775228643,0,0.00720170077066172,False,11,True
+7,spike,11,Median extrema,0.015521432219925121,1,0.0,False,12,True
+7,spike,11,Regularized median,0.015521432219925121,1,0.0,False,12,True
+7,spike,11,Pooled quantiles,0.11568583959921595,1,0.0,False,16,True
+7,spike,11,Median local quantiles,0.12218688051988807,1,0.0,False,16,True
+7,spike,12,Global min–max,0.32012740973768855,1,0.0,False,12,True
+7,spike,12,Median extrema,0.02511713149349893,1,0.0,False,15,True
+7,spike,12,Regularized median,0.02511713149349893,1,0.0,False,15,True
+7,spike,12,Pooled quantiles,0.0986705153452286,0,0.011087328767123317,False,18,True
+7,spike,12,Median local quantiles,0.09964767547206259,0,0.011087328767123317,False,18,True
+7,spike,13,Global min–max,0.3241354026601513,1,0.0,False,11,True
+7,spike,13,Median extrema,0.018804131312155997,1,0.0,False,12,True
+7,spike,13,Regularized median,0.018804131312155997,1,0.0,False,12,True
+7,spike,13,Pooled quantiles,0.0962910489496491,1,0.0,False,13,True
+7,spike,13,Median local quantiles,0.10304314941964912,1,0.0,False,13,True
+7,spike,14,Global min–max,0.2706471484361011,0,0.1530636471555109,False,11,True
+7,spike,14,Median extrema,0.024159415228785053,1,0.0,False,12,True
+7,spike,14,Regularized median,0.024159415228785053,1,0.0,False,12,True
+7,spike,14,Pooled quantiles,0.08618646460207642,1,0.0,False,13,True
+7,spike,14,Median local quantiles,0.09301308693683802,1,0.0,False,13,True
+7,spike,15,Global min–max,0.23624380314108964,0,0.11150177890179605,False,10,True
+7,spike,15,Median extrema,0.015112892163894555,1,0.0,False,12,True
+7,spike,15,Regularized median,0.015112892163894555,1,0.0,False,12,True
+7,spike,15,Pooled quantiles,0.12001780605437544,0,0.03900617257490677,False,13,True
+7,spike,15,Median local quantiles,0.1310413071907283,0,0.03900617257490677,False,13,True
+7,spike,16,Global min–max,0.39575145082829183,1,0.0,False,12,True
+7,spike,16,Median extrema,0.02321686973258667,1,0.0,False,13,True
+7,spike,16,Regularized median,0.02321686973258667,1,0.0,False,13,True
+7,spike,16,Pooled quantiles,0.09294625445376682,1,0.0,False,16,True
+7,spike,16,Median local quantiles,0.09942420096590064,1,0.0,False,16,True
+7,spike,17,Global min–max,0.2395733051576994,0,0.1187865497076023,False,10,True
+7,spike,17,Median extrema,0.01122539571667478,1,0.0,False,12,True
+7,spike,17,Regularized median,0.01122539571667478,1,0.0,False,12,True
+7,spike,17,Pooled quantiles,0.15412441208495503,1,0.0,False,15,True
+7,spike,17,Median local quantiles,0.16468920414807484,0,0.07401315789473681,False,15,True
+7,spike,18,Global min–max,0.2862751052397774,0,0.0244186046511628,False,11,True
+7,spike,18,Median extrema,0.01662875982465575,1,0.0,False,12,True
+7,spike,18,Regularized median,0.01662875982465575,1,0.0,False,12,True
+7,spike,18,Pooled quantiles,0.08218601917856498,1,0.0,False,12,True
+7,spike,18,Median local quantiles,0.09503472887025219,1,0.0,False,12,True
+7,spike,19,Global min–max,0.21696596329428008,0,0.10764338115716818,False,10,True
+7,spike,19,Median extrema,0.019819902431155802,1,0.0,False,12,True
+7,spike,19,Regularized median,0.019819902431155802,1,0.0,False,12,True
+7,spike,19,Pooled quantiles,0.0986861034460128,1,0.0,False,15,True
+7,spike,19,Median local quantiles,0.11670386409266914,0,0.0735057983942908,False,16,True
+7,spike,20,Global min–max,0.20479903717596684,1,0.0,False,10,True
+7,spike,20,Median extrema,0.016659125625217815,1,0.0,False,11,True
+7,spike,20,Regularized median,0.016659125625217815,1,0.0,False,11,True
+7,spike,20,Pooled quantiles,0.10882524498559623,1,0.0,False,12,True
+7,spike,20,Median local quantiles,0.1153102091024871,1,0.0,False,12,True
+7,spike,21,Global min–max,0.3440117484960349,0,0.11743456298790765,False,11,True
+7,spike,21,Median extrema,0.03250995691737111,1,0.0,False,13,True
+7,spike,21,Regularized median,0.03250995691737111,1,0.0,False,13,True
+7,spike,21,Pooled quantiles,0.07322710556729134,1,0.0,False,14,True
+7,spike,21,Median local quantiles,0.07635276471254307,1,0.0,False,14,True
+7,spike,22,Global min–max,0.3297888886632953,1,0.0,False,12,True
+7,spike,22,Median extrema,0.017115198631252212,1,0.0,False,12,True
+7,spike,22,Regularized median,0.017115198631252212,1,0.0,False,12,True
+7,spike,22,Pooled quantiles,0.08358961816162308,0,0.025654999899539913,False,13,True
+7,spike,22,Median local quantiles,0.08902004189489486,0,0.025654999899539913,False,13,True
+7,spike,23,Global min–max,0.30953644979931894,0,0.1085420372061722,False,11,True
+7,spike,23,Median extrema,0.019161527740586232,1,0.0,False,13,True
+7,spike,23,Regularized median,0.019161527740586232,1,0.0,False,13,True
+7,spike,23,Pooled quantiles,0.12518155253658894,1,0.0,False,16,True
+7,spike,23,Median local quantiles,0.12959623919345875,1,0.0,False,16,True
+7,spike,24,Global min–max,0.2462939488312074,0,0.07647527910685813,False,10,True
+7,spike,24,Median extrema,0.021905664050778383,0,0.0015821824252542221,False,12,True
+7,spike,24,Regularized median,0.021905664050778383,0,0.0015821824252542221,False,12,True
+7,spike,24,Pooled quantiles,0.12204261287903667,0,0.003668993777507998,False,14,True
+7,spike,24,Median local quantiles,0.13339015050521216,0,0.003668993777507998,False,15,True
+7,spike,25,Global min–max,0.22235531571590247,1,0.0,False,10,True
+7,spike,25,Median extrema,0.017108879553896585,1,0.0,False,13,True
+7,spike,25,Regularized median,0.017108879553896585,1,0.0,False,13,True
+7,spike,25,Pooled quantiles,0.08036457214720998,1,0.0,False,14,True
+7,spike,25,Median local quantiles,0.0902002696876915,1,0.0,False,14,True
+7,spike,26,Global min–max,0.2550622871518465,0,0.06525423728813556,False,12,True
+7,spike,26,Median extrema,0.019774483090087523,1,0.0,False,12,True
+7,spike,26,Regularized median,0.019774483090087523,1,0.0,False,12,True
+7,spike,26,Pooled quantiles,0.07681164891244292,0,0.004476629837450091,False,13,True
+7,spike,26,Median local quantiles,0.08407990771574486,0,0.004476629837450091,False,13,True
+7,spike,27,Global min–max,0.2940295259544813,0,0.06388888888888895,False,12,True
+7,spike,27,Median extrema,0.01761202863008805,1,0.0,False,12,True
+7,spike,27,Regularized median,0.01761202863008805,1,0.0,False,12,True
+7,spike,27,Pooled quantiles,0.07066097957547095,1,0.0,False,12,True
+7,spike,27,Median local quantiles,0.0761398446811674,1,0.0,False,12,True
+7,spike,28,Global min–max,0.3257039369165536,1,0.0,False,11,True
+7,spike,28,Median extrema,0.019285070376449203,0,1.3877787807814457e-17,False,12,True
+7,spike,28,Regularized median,0.019285070376449203,0,1.3877787807814457e-17,False,12,True
+7,spike,28,Pooled quantiles,0.09650273602067079,0,1.3877787807814457e-17,False,13,True
+7,spike,28,Median local quantiles,0.10618514114202555,0,1.3877787807814457e-17,False,13,True
+7,spike,29,Global min–max,0.2333002060238644,1,0.0,False,10,True
+7,spike,29,Median extrema,0.016164795679285533,1,0.0,False,12,True
+7,spike,29,Regularized median,0.016164795679285533,1,0.0,False,12,True
+7,spike,29,Pooled quantiles,0.10642334592284662,0,0.02840909090909091,False,12,True
+7,spike,29,Median local quantiles,0.11248361252636692,0,0.02840909090909091,False,12,True
+7,shift,0,Global min–max,0.255399487316675,1,0.0,False,34,True
+7,shift,0,Median extrema,0.021945334442002036,1,0.0,False,36,True
+7,shift,0,Regularized median,0.021945334442002036,1,0.0,False,36,True
+7,shift,0,Pooled quantiles,0.2944743544643169,0,0.011872384937238523,False,37,True
+7,shift,0,Median local quantiles,0.13048034036518297,0,0.011872384937238523,False,36,True
+7,shift,1,Global min–max,0.3482990812987792,1,0.0,False,34,True
+7,shift,1,Median extrema,0.029972551245089556,1,0.0,False,35,True
+7,shift,1,Regularized median,0.029972551245089556,1,0.0,False,35,True
+7,shift,1,Pooled quantiles,0.43848866927555785,1,0.0,False,36,True
+7,shift,1,Median local quantiles,0.14542712316176998,1,0.0,False,36,True
+7,shift,2,Global min–max,0.39832992450419613,1,0.0,False,34,True
+7,shift,2,Median extrema,0.027078368207220805,1,0.0,False,34,True
+7,shift,2,Regularized median,0.027078368207220805,1,0.0,False,34,True
+7,shift,2,Pooled quantiles,0.5189924786778676,0,0.02232200752172228,False,36,True
+7,shift,2,Median local quantiles,0.151632594291113,0,0.024105174426144543,False,35,True
+7,shift,3,Global min–max,0.3983585237279269,1,0.0,False,34,True
+7,shift,3,Median extrema,0.018487806990562045,1,0.0,False,34,True
+7,shift,3,Regularized median,0.018487806990562045,1,0.0,False,34,True
+7,shift,3,Pooled quantiles,0.5160020759472208,1,0.0,False,36,True
+7,shift,3,Median local quantiles,0.1573781862784451,0,0.04094767789302918,False,35,True
+7,shift,4,Global min–max,0.3144059856926954,1,0.0,False,34,True
+7,shift,4,Median extrema,0.020754301459293606,1,0.0,False,35,True
+7,shift,4,Regularized median,0.020754301459293606,1,0.0,False,35,True
+7,shift,4,Pooled quantiles,0.37467713446967593,1,0.0,False,36,True
+7,shift,4,Median local quantiles,0.1155944553325575,1,0.0,False,35,True
+7,shift,5,Global min–max,0.34136265220520917,1,0.0,False,35,True
+7,shift,5,Median extrema,0.016887953477234673,1,0.0,False,35,True
+7,shift,5,Regularized median,0.016887953477234673,1,0.0,False,35,True
+7,shift,5,Pooled quantiles,0.40768922762198534,1,0.0,False,37,True
+7,shift,5,Median local quantiles,0.100912246505617,1,0.0,False,35,True
+7,shift,6,Global min–max,0.3257644094760344,1,0.0,False,35,True
+7,shift,6,Median extrema,0.02957725463272518,1,0.0,False,35,True
+7,shift,6,Regularized median,0.02957725463272518,1,0.0,False,35,True
+7,shift,6,Pooled quantiles,0.3766659664605596,1,0.0,False,37,True
+7,shift,6,Median local quantiles,0.07757365852785542,1,0.0,False,35,True
+7,shift,7,Global min–max,0.28342109293626533,1,0.0,False,35,True
+7,shift,7,Median extrema,0.029314738517608394,1,0.0,False,36,True
+7,shift,7,Regularized median,0.029314738517608394,1,0.0,False,36,True
+7,shift,7,Pooled quantiles,0.33453077295428185,1,0.0,False,37,True
+7,shift,7,Median local quantiles,0.11546134566697573,0,0.04106637509647537,False,36,True
+7,shift,8,Global min–max,0.4069867483988899,1,0.0,False,35,True
+7,shift,8,Median extrema,0.02403792497092448,1,0.0,False,34,True
+7,shift,8,Regularized median,0.02403792497092448,1,0.0,False,34,True
+7,shift,8,Pooled quantiles,0.4799571452801483,1,0.0,False,37,True
+7,shift,8,Median local quantiles,0.0920028823672597,1,0.0,False,35,True
+7,shift,9,Global min–max,0.4358680420041638,1,0.0,False,35,True
+7,shift,9,Median extrema,0.024519500501896874,1,0.0,False,33,True
+7,shift,9,Regularized median,0.024519500501896874,1,0.0,False,33,True
+7,shift,9,Pooled quantiles,0.5608020319728885,0,0.02016961289507309,False,37,True
+7,shift,9,Median local quantiles,0.1477205008998416,0,0.02016961289507309,False,35,True
+7,shift,10,Global min–max,0.34284849392650646,0,0.0063673159625600995,False,35,True
+7,shift,10,Median extrema,0.023602756850176577,1,0.0,False,35,True
+7,shift,10,Regularized median,0.023602756850176577,1,0.0,False,35,True
+7,shift,10,Pooled quantiles,0.4166342821180619,1,0.0,False,36,True
+7,shift,10,Median local quantiles,0.09687701080294978,1,0.0,False,35,True
+7,shift,11,Global min–max,0.37645014527623133,1,0.0,False,35,True
+7,shift,11,Median extrema,0.02179255066354487,1,0.0,False,34,True
+7,shift,11,Regularized median,0.02179255066354487,1,0.0,False,34,True
+7,shift,11,Pooled quantiles,0.4539904500614539,1,0.0,False,36,True
+7,shift,11,Median local quantiles,0.09541189988289163,1,0.0,False,35,True
+7,shift,12,Global min–max,0.2529132848055582,1,0.0,False,35,True
+7,shift,12,Median extrema,0.019982942727594634,1,0.0,False,36,True
+7,shift,12,Regularized median,0.019982942727594634,1,0.0,False,36,True
+7,shift,12,Pooled quantiles,0.29008053421318286,1,0.0,False,36,True
+7,shift,12,Median local quantiles,0.09936970285142553,1,0.0,False,35,True
+7,shift,13,Global min–max,0.28640918350503203,1,0.0,False,35,True
+7,shift,13,Median extrema,0.027017504666986412,1,0.0,False,36,True
+7,shift,13,Regularized median,0.027017504666986412,1,0.0,False,36,True
+7,shift,13,Pooled quantiles,0.33232415402426363,1,0.0,False,37,True
+7,shift,13,Median local quantiles,0.12959042959687667,1,0.0,False,36,True
+7,shift,14,Global min–max,0.3100567598478011,1,0.0,False,35,True
+7,shift,14,Median extrema,0.022353378939058244,1,0.0,False,35,True
+7,shift,14,Regularized median,0.022353378939058244,1,0.0,False,35,True
+7,shift,14,Pooled quantiles,0.35474868663926357,1,0.0,False,36,True
+7,shift,14,Median local quantiles,0.10583355813427417,1,0.0,False,35,True
+7,shift,15,Global min–max,0.319370754371299,1,0.0,False,35,True
+7,shift,15,Median extrema,0.030487711164983763,1,0.0,False,35,True
+7,shift,15,Regularized median,0.030487711164983763,1,0.0,False,35,True
+7,shift,15,Pooled quantiles,0.3842140700416638,1,0.0,False,37,True
+7,shift,15,Median local quantiles,0.13459782575717621,0,0.06124961373535909,False,36,True
+7,shift,16,Global min–max,0.4270194471646715,1,0.0,False,34,True
+7,shift,16,Median extrema,0.021009339884283374,1,0.0,False,33,True
+7,shift,16,Regularized median,0.021009339884283374,1,0.0,False,33,True
+7,shift,16,Pooled quantiles,0.5349877401049586,1,0.0,False,36,True
+7,shift,16,Median local quantiles,0.1284945485749108,1,0.0,False,34,True
+7,shift,17,Global min–max,0.3313002266115736,1,0.0,False,34,True
+7,shift,17,Median extrema,0.029749941153209145,1,0.0,False,35,True
+7,shift,17,Regularized median,0.029749941153209145,1,0.0,False,35,True
+7,shift,17,Pooled quantiles,0.4249749628997126,0,0.047084755403868056,False,37,True
+7,shift,17,Median local quantiles,0.11738870428658998,0,0.047084755403868056,False,35,True
+7,shift,18,Global min–max,0.25447588761207934,1,0.0,False,35,True
+7,shift,18,Median extrema,0.025670911947379728,1,0.0,False,36,True
+7,shift,18,Regularized median,0.025670911947379728,1,0.0,False,36,True
+7,shift,18,Pooled quantiles,0.282998757218827,1,0.0,False,37,True
+7,shift,18,Median local quantiles,0.0932359848726937,1,0.0,False,36,True
+7,shift,19,Global min–max,0.398840515854844,1,0.0,False,35,True
+7,shift,19,Median extrema,0.019665276206192968,1,0.0,False,34,True
+7,shift,19,Regularized median,0.019665276206192968,1,0.0,False,34,True
+7,shift,19,Pooled quantiles,0.47391420041705845,1,0.0,False,36,True
+7,shift,19,Median local quantiles,0.09428966424954008,1,0.0,False,35,True
+7,shift,20,Global min–max,0.24327906978197072,1,0.0,False,35,True
+7,shift,20,Median extrema,0.028316760202938274,1,0.0,False,36,True
+7,shift,20,Regularized median,0.028316760202938274,1,0.0,False,36,True
+7,shift,20,Pooled quantiles,0.26720197209144225,1,0.0,False,37,True
+7,shift,20,Median local quantiles,0.10406838675455779,1,0.0,False,36,True
+7,shift,21,Global min–max,0.24945024207532743,1,0.0,False,35,True
+7,shift,21,Median extrema,0.018956984553095642,1,0.0,False,36,True
+7,shift,21,Regularized median,0.018956984553095642,1,0.0,False,36,True
+7,shift,21,Pooled quantiles,0.2724433594930682,1,0.0,False,37,True
+7,shift,21,Median local quantiles,0.0879877990070758,1,0.0,False,36,True
+7,shift,22,Global min–max,0.2977168493350281,1,0.0,False,35,True
+7,shift,22,Median extrema,0.03720765315034406,1,0.0,False,36,True
+7,shift,22,Regularized median,0.03720765315034406,1,0.0,False,36,True
+7,shift,22,Pooled quantiles,0.3406414392651594,1,0.0,False,37,True
+7,shift,22,Median local quantiles,0.07151773351323393,1,0.0,False,35,True
+7,shift,23,Global min–max,0.4003912996913604,1,0.0,False,35,True
+7,shift,23,Median extrema,0.026065968637249366,1,0.0,False,34,True
+7,shift,23,Regularized median,0.026065968637249366,1,0.0,False,34,True
+7,shift,23,Pooled quantiles,0.5033199922036937,1,0.0,False,37,True
+7,shift,23,Median local quantiles,0.13412944412422545,1,0.0,False,35,True
+7,shift,24,Global min–max,0.29768928010384804,1,0.0,False,35,True
+7,shift,24,Median extrema,0.03148391896543758,1,0.0,False,36,True
+7,shift,24,Regularized median,0.03148391896543758,1,0.0,False,36,True
+7,shift,24,Pooled quantiles,0.3318794795614152,1,0.0,False,37,True
+7,shift,24,Median local quantiles,0.06571506556344772,1,0.0,False,36,True
+7,shift,25,Global min–max,0.32410576439587063,1,0.0,False,35,True
+7,shift,25,Median extrema,0.03121691290982545,1,0.0,False,35,True
+7,shift,25,Regularized median,0.03121691290982545,1,0.0,False,35,True
+7,shift,25,Pooled quantiles,0.38429663593677504,1,0.0,False,36,True
+7,shift,25,Median local quantiles,0.11773913532134436,1,0.0,False,36,True
+7,shift,26,Global min–max,0.34485999212847396,1,0.0,False,35,True
+7,shift,26,Median extrema,0.024455893593439325,1,0.0,False,35,True
+7,shift,26,Regularized median,0.024455893593439325,1,0.0,False,35,True
+7,shift,26,Pooled quantiles,0.41723074132383003,1,0.0,False,37,True
+7,shift,26,Median local quantiles,0.12261431197181738,1,0.0,False,35,True
+7,shift,27,Global min–max,0.2736448252818732,1,0.0,False,35,True
+7,shift,27,Median extrema,0.02473505083920193,1,0.0,False,36,True
+7,shift,27,Regularized median,0.02473505083920193,1,0.0,False,36,True
+7,shift,27,Pooled quantiles,0.30317552901674716,1,0.0,False,37,True
+7,shift,27,Median local quantiles,0.08290166599790547,1,0.0,False,36,True
+7,shift,28,Global min–max,0.4286234058969307,1,0.0,False,34,True
+7,shift,28,Median extrema,0.023742210312255884,1,0.0,False,33,True
+7,shift,28,Regularized median,0.023742210312255884,1,0.0,False,33,True
+7,shift,28,Pooled quantiles,0.5462448235789771,1,0.0,False,36,True
+7,shift,28,Median local quantiles,0.14485378180452932,1,0.0,False,35,True
+7,shift,29,Global min–max,0.34412749063419984,0,0.02100000000000002,False,35,True
+7,shift,29,Median extrema,0.02765311327621194,1,0.0,False,35,True
+7,shift,29,Regularized median,0.02765311327621194,1,0.0,False,35,True
+7,shift,29,Pooled quantiles,0.4102244139271374,1,0.0,False,36,True
+7,shift,29,Median local quantiles,0.10831044980087823,1,0.0,False,35,True
+7,collapse,0,Global min–max,0.018750403733239916,1,0.0,False,29,True
+7,collapse,0,Median extrema,0.022604823618888048,1,0.0,False,30,True
+7,collapse,0,Regularized median,0.022604823618888048,1,0.0,False,30,True
+7,collapse,0,Pooled quantiles,0.14734545653607709,1,0.0,False,34,True
+7,collapse,0,Median local quantiles,0.11285995474993799,1,0.0,False,33,True
+7,collapse,1,Global min–max,0.019902178668708918,1,0.0,False,28,True
+7,collapse,1,Median extrema,0.018175605180624155,1,0.0,False,29,True
+7,collapse,1,Regularized median,0.018175605180624155,1,0.0,False,29,True
+7,collapse,1,Pooled quantiles,0.15909634006412382,1,0.0,False,34,True
+7,collapse,1,Median local quantiles,0.14671741127743476,1,0.0,False,34,True
+7,collapse,2,Global min–max,0.026035512066944044,1,0.0,False,28,True
+7,collapse,2,Median extrema,0.02338003149844551,1,0.0,False,29,True
+7,collapse,2,Regularized median,0.02338003149844551,1,0.0,False,29,True
+7,collapse,2,Pooled quantiles,0.14231075829494652,1,0.0,False,32,True
+7,collapse,2,Median local quantiles,0.12642933069437548,1,0.0,False,32,True
+7,collapse,3,Global min–max,0.012460224058339766,1,0.0,False,28,True
+7,collapse,3,Median extrema,0.011807769388272703,1,0.0,False,29,True
+7,collapse,3,Regularized median,0.011807769388272703,1,0.0,False,29,True
+7,collapse,3,Pooled quantiles,0.17314134027436973,1,0.0,False,32,True
+7,collapse,3,Median local quantiles,0.13388031506447573,1,0.0,False,31,True
+7,collapse,4,Global min–max,0.02338318481353384,1,0.0,False,28,True
+7,collapse,4,Median extrema,0.023073377357357233,1,0.0,False,29,True
+7,collapse,4,Regularized median,0.023073377357357233,1,0.0,False,29,True
+7,collapse,4,Pooled quantiles,0.13465178349324963,1,0.0,False,33,True
+7,collapse,4,Median local quantiles,0.11977412072606466,1,0.0,False,32,True
+7,collapse,5,Global min–max,0.02122900053380008,1,0.0,False,29,True
+7,collapse,5,Median extrema,0.019846847441898918,1,0.0,False,30,True
+7,collapse,5,Regularized median,0.019846847441898918,1,0.0,False,30,True
+7,collapse,5,Pooled quantiles,0.13447276040753947,1,0.0,False,34,True
+7,collapse,5,Median local quantiles,0.11796024793501315,1,0.0,False,34,True
+7,collapse,6,Global min–max,0.02066887934643959,1,0.0,False,32,True
+7,collapse,6,Median extrema,0.02006592199751435,1,0.0,False,32,True
+7,collapse,6,Regularized median,0.02006592199751435,1,0.0,False,32,True
+7,collapse,6,Pooled quantiles,0.11372524479808155,0,0.0021404109589041043,False,35,True
+7,collapse,6,Median local quantiles,0.1279168167910428,0,0.0021404109589041043,False,35,True
+7,collapse,7,Global min–max,0.01509753970806107,1,0.0,False,30,True
+7,collapse,7,Median extrema,0.013809302365719865,1,0.0,False,31,True
+7,collapse,7,Regularized median,0.013809302365719865,1,0.0,False,31,True
+7,collapse,7,Pooled quantiles,0.10441020745842705,1,0.0,False,35,True
+7,collapse,7,Median local quantiles,0.12886740515383435,0,0.0538521894896512,False,34,True
+7,collapse,8,Global min–max,0.026158832286038873,1,0.0,False,30,True
+7,collapse,8,Median extrema,0.024923775775050814,1,0.0,False,30,True
+7,collapse,8,Regularized median,0.024923775775050814,1,0.0,False,30,True
+7,collapse,8,Pooled quantiles,0.1512904429215927,1,0.0,False,34,True
+7,collapse,8,Median local quantiles,0.13702528293657534,1,0.0,False,34,True
+7,collapse,9,Global min–max,0.018312432680164838,1,0.0,False,30,True
+7,collapse,9,Median extrema,0.019708234608621887,1,0.0,False,30,True
+7,collapse,9,Regularized median,0.019708234608621887,1,0.0,False,30,True
+7,collapse,9,Pooled quantiles,0.099394102037602,1,0.0,False,35,True
+7,collapse,9,Median local quantiles,0.10259482070759882,1,0.0,False,34,True
+7,collapse,10,Global min–max,0.017077284492041832,1,0.0,False,31,True
+7,collapse,10,Median extrema,0.019197974831660223,1,0.0,False,31,True
+7,collapse,10,Regularized median,0.019197974831660223,1,0.0,False,31,True
+7,collapse,10,Pooled quantiles,0.109602267089061,1,0.0,False,35,True
+7,collapse,10,Median local quantiles,0.12011318416463886,1,0.0,False,35,True
+7,collapse,11,Global min–max,0.022740993828957036,1,0.0,False,29,True
+7,collapse,11,Median extrema,0.025398936730487764,1,0.0,False,30,True
+7,collapse,11,Regularized median,0.025398936730487764,1,0.0,False,30,True
+7,collapse,11,Pooled quantiles,0.13841774188463055,1,0.0,False,33,True
+7,collapse,11,Median local quantiles,0.11855062240105725,1,0.0,False,32,True
+7,collapse,12,Global min–max,0.017540510053805324,1,0.0,False,31,True
+7,collapse,12,Median extrema,0.016416743278508908,1,0.0,False,31,True
+7,collapse,12,Regularized median,0.016416743278508908,1,0.0,False,31,True
+7,collapse,12,Pooled quantiles,0.12975826835695004,1,0.0,False,35,True
+7,collapse,12,Median local quantiles,0.10735966515531546,1,0.0,False,35,True
+7,collapse,13,Global min–max,0.01759083578099614,1,0.0,False,29,True
+7,collapse,13,Median extrema,0.017391366719392728,1,0.0,False,29,True
+7,collapse,13,Regularized median,0.017391366719392728,1,0.0,False,29,True
+7,collapse,13,Pooled quantiles,0.13594139502728098,1,0.0,False,33,True
+7,collapse,13,Median local quantiles,0.0979221891493268,1,0.0,False,31,True
+7,collapse,14,Global min–max,0.022672707507191678,1,0.0,False,29,True
+7,collapse,14,Median extrema,0.02715384869782088,0,0.008193560825139806,False,30,True
+7,collapse,14,Regularized median,0.02715384869782088,0,0.008193560825139806,False,30,True
+7,collapse,14,Pooled quantiles,0.12766985234469497,1,0.0,False,34,True
+7,collapse,14,Median local quantiles,0.09968979519340572,1,0.0,False,32,True
+7,collapse,15,Global min–max,0.022763430763563408,1,0.0,False,29,True
+7,collapse,15,Median extrema,0.021647213993139982,1,0.0,False,30,True
+7,collapse,15,Regularized median,0.021647213993139982,1,0.0,False,30,True
+7,collapse,15,Pooled quantiles,0.16488741814348415,1,0.0,False,34,True
+7,collapse,15,Median local quantiles,0.14350508322946032,1,0.0,False,34,True
+7,collapse,16,Global min–max,0.01593720065047898,1,0.0,False,29,True
+7,collapse,16,Median extrema,0.015272828212841169,1,0.0,False,30,True
+7,collapse,16,Regularized median,0.015272828212841169,1,0.0,False,30,True
+7,collapse,16,Pooled quantiles,0.15684748949161278,1,0.0,False,34,True
+7,collapse,16,Median local quantiles,0.11816599328022115,1,0.0,False,33,True
+7,collapse,17,Global min–max,0.02503793088267834,1,0.0,False,30,True
+7,collapse,17,Median extrema,0.025771636008862193,1,0.0,False,31,True
+7,collapse,17,Regularized median,0.025771636008862193,1,0.0,False,31,True
+7,collapse,17,Pooled quantiles,0.12591872263541073,1,0.0,False,35,True
+7,collapse,17,Median local quantiles,0.11874234239621262,1,0.0,False,35,True
+7,collapse,18,Global min–max,0.020916112065686283,1,0.0,False,28,True
+7,collapse,18,Median extrema,0.02141465746186053,1,0.0,False,29,True
+7,collapse,18,Regularized median,0.02141465746186053,1,0.0,False,29,True
+7,collapse,18,Pooled quantiles,0.16169357076173624,1,0.0,False,31,True
+7,collapse,18,Median local quantiles,0.12462190046207251,1,0.0,False,31,True
+7,collapse,19,Global min–max,0.027373626173028527,1,0.0,False,30,True
+7,collapse,19,Median extrema,0.0322666724544723,0,0.004705024392697141,False,31,True
+7,collapse,19,Regularized median,0.0322666724544723,0,0.004705024392697141,False,31,True
+7,collapse,19,Pooled quantiles,0.1356982140990925,1,0.0,False,35,True
+7,collapse,19,Median local quantiles,0.13306511668499296,1,0.0,False,35,True
+7,collapse,20,Global min–max,0.013170793830581751,1,0.0,False,28,True
+7,collapse,20,Median extrema,0.015803604214122483,1,0.0,False,29,True
+7,collapse,20,Regularized median,0.015803604214122483,1,0.0,False,29,True
+7,collapse,20,Pooled quantiles,0.18089344039115204,1,0.0,False,35,True
+7,collapse,20,Median local quantiles,0.15514098074092694,1,0.0,False,34,True
+7,collapse,21,Global min–max,0.012460869996990512,1,0.0,False,29,True
+7,collapse,21,Median extrema,0.01082746585706948,1,0.0,False,29,True
+7,collapse,21,Regularized median,0.01082746585706948,1,0.0,False,29,True
+7,collapse,21,Pooled quantiles,0.1369706290425478,1,0.0,False,31,True
+7,collapse,21,Median local quantiles,0.11755373233523893,1,0.0,False,31,True
+7,collapse,22,Global min–max,0.024328118575935465,1,0.0,False,29,True
+7,collapse,22,Median extrema,0.01939760699135981,1,0.0,False,30,True
+7,collapse,22,Regularized median,0.01939760699135981,1,0.0,False,30,True
+7,collapse,22,Pooled quantiles,0.1326700656007487,0,0.03593547139581782,False,34,True
+7,collapse,22,Median local quantiles,0.11845851393362007,0,0.03593547139581782,False,34,True
+7,collapse,23,Global min–max,0.018983288770720422,1,0.0,False,31,True
+7,collapse,23,Median extrema,0.02136968669811156,1,0.0,False,32,True
+7,collapse,23,Regularized median,0.02136968669811156,1,0.0,False,32,True
+7,collapse,23,Pooled quantiles,0.11044548384046252,0,0.0056603773584905925,False,35,True
+7,collapse,23,Median local quantiles,0.12211775408914821,0,0.0056603773584905925,False,35,True
+7,collapse,24,Global min–max,0.01649311447921396,1,0.0,False,29,True
+7,collapse,24,Median extrema,0.01957266190753036,1,0.0,False,30,True
+7,collapse,24,Regularized median,0.01957266190753036,1,0.0,False,30,True
+7,collapse,24,Pooled quantiles,0.1289867708627926,1,0.0,False,32,True
+7,collapse,24,Median local quantiles,0.09155456043943433,1,0.0,False,32,True
+7,collapse,25,Global min–max,0.01793192438831979,1,0.0,False,29,True
+7,collapse,25,Median extrema,0.01831872141160298,1,0.0,False,30,True
+7,collapse,25,Regularized median,0.01831872141160298,1,0.0,False,30,True
+7,collapse,25,Pooled quantiles,0.13864534603090206,1,0.0,False,33,True
+7,collapse,25,Median local quantiles,0.1103246009541214,1,0.0,False,32,True
+7,collapse,26,Global min–max,0.0155552516686782,1,0.0,False,29,True
+7,collapse,26,Median extrema,0.01464783497160278,1,0.0,False,30,True
+7,collapse,26,Regularized median,0.01464783497160278,1,0.0,False,30,True
+7,collapse,26,Pooled quantiles,0.16304375928088205,0,0.022538751296084847,False,34,True
+7,collapse,26,Median local quantiles,0.14807939351267657,0,0.022538751296084847,False,34,True
+7,collapse,27,Global min–max,0.024850155315458537,1,0.0,False,29,True
+7,collapse,27,Median extrema,0.026239107438805448,1,0.0,False,30,True
+7,collapse,27,Regularized median,0.026239107438805448,1,0.0,False,30,True
+7,collapse,27,Pooled quantiles,0.13015689075659148,0,0.03485465116279064,False,34,True
+7,collapse,27,Median local quantiles,0.09409049565568968,1,0.0,False,33,True
+7,collapse,28,Global min–max,0.014185608074150965,1,0.0,False,31,True
+7,collapse,28,Median extrema,0.011292605957232357,1,0.0,False,31,True
+7,collapse,28,Regularized median,0.011292605957232357,1,0.0,False,31,True
+7,collapse,28,Pooled quantiles,0.14573544819303133,1,0.0,False,35,True
+7,collapse,28,Median local quantiles,0.13666516641849974,1,0.0,False,34,True
+7,collapse,29,Global min–max,0.015569456941667108,1,0.0,False,29,True
+7,collapse,29,Median extrema,0.01726491488522408,1,0.0,False,30,True
+7,collapse,29,Regularized median,0.01726491488522408,1,0.0,False,30,True
+7,collapse,29,Pooled quantiles,0.14145016975428173,1,0.0,False,34,True
+7,collapse,29,Median local quantiles,0.10695199532626824,1,0.0,False,33,True
