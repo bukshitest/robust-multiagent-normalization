@@ -1,0 +1,10 @@
+# Local environments and generated replay outputs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+replay/
+replay_*/
+.DS_Store
+Thumbs.db

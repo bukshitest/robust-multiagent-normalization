@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research software or its archived results, please cite this repository and the associated manuscript when published."
+title: "Robust Normalization for Distributed Multi-Agent Multi-Criteria Decision-Making: Sharp Range Bounds and Exact Floor Calibration — Reproduction Package"
+type: software
+authors:
+  - family-names: Eshankulov
+    given-names: Khamza
+  - family-names: Farmonova
+    given-names: Robiya
+  - family-names: Nasimov
+    given-names: Rashid
+keywords:
+  - distributed decision-making
+  - multi-agent systems
+  - robust normalization
+  - range calibration
+  - reproducibility
