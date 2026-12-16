@@ -1,0 +1,4 @@
+omega,envelope_violations,limit_collapse,floor_0_02_active,terminal_spread_max,total
+2^-8,0,400,400,5.551115123125783e-16,400
+2^-4,0,399,400,5.551115123125783e-16,400
+2^-1,0,0,0,8.881784197001252e-16,400

@@ -13,7 +13,7 @@ out.mkdir(parents=True)
 for source in (root / 'code').glob('*.py'):
     shutil.copy2(source, out / source.name)
 env = dict(os.environ, OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1', MKL_NUM_THREADS='1', PYTHONUTF8='1')
-for name in ['reproduce','exact_regression','range_v15','numeric_v15','synthetic','unknown_set','experiment_v16','final_audit_additions','make_figures','make_figures_final','decision_stability','summarize']:
+for name in ['reproduce','exact_regression','range_v15','numeric_v15','synthetic','calibration_bootstrap','unknown_set','experiment_v16','final_audit_additions','make_figures','decision_stability','resilient_scale','make_figures_final','theory_checks','summarize']:
     print(f'Running {name}.py', flush=True)
     with (out / (name + '.log')).open('w', encoding='utf-8') as log:
         subprocess.run([sys.executable, str(out / (name + '.py'))], cwd=out, env=env, stdout=log, stderr=subprocess.STDOUT, check=True)
