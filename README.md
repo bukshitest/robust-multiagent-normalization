@@ -1,7 +1,7 @@
 # Robust Normalization for Distributed Multi-Agent Multi-Criteria Decision-Making: Sharp Range Bounds and Exact Floor Calibration
 
 **Manuscript:** Mathematics, FINAL (MDPI author-order revision and final audit)  
-**Authors:** Khamza Eshankulov, Robiya Farmonova, Rashid Nasimov (corresponding author).  
+**Authors:** Khamza Eshankulov, Akramov Vohidjon, Robiya Farmonova, Firuz Nurulloyev, Sadullayev Ibrat Shuxratovich, Rashid Nasimov (corresponding author).  
 **Repository:** https://github.com/bukshitest/robust-multiagent-normalization  
 **Status:** Repository-ready reproduction bundle for the manuscript intended for the Special Issue *Advances in Distributed Decision-Making and Multi-Agent Control* (submission pending). Released under the MIT License (see `LICENSE`). No publication or DOI is claimed.
 
@@ -62,7 +62,7 @@ The CSV files in `tables/` keep the numbering of the earlier long draft so that 
 
 Draft Sections 6.6 (range collapse), 6.7 (Wine), 6.11 (extended comparators) and 6.12 (floor sensitivity) are Sections 6.7, 6.8, 6.6 and 6.9 of the final manuscript. The final manuscript has no appendices and no supplementary file: draft Sections 6.8 (serialization) and 6.10 (calibration regression), the regret heatmap (draft Figure 3, here figure_S1.png) and the former Appendix tables are documented only in this package. Sections 6.10 and 6.11 of the final manuscript are new (below).
 
-Manuscript Tables 1–3 (related-work scope, symbols, factorial design) are not result tables; the result tables are Tables 4–7 of manuscript version v3.
+Manuscript Tables 1–3 (related-work scope, symbols, factorial design) are not result tables; the result tables are Tables 4–7 of the manuscript.
 
 ## Audit additions (manuscript v4)
 
@@ -97,3 +97,25 @@ The three scripts added for the final manuscript (`make_figures_final.py`, `deci
 ## Repository integrity and citation
 
 The `.gitattributes` file disables automatic line-ending conversion so the SHA-256 manifest remains valid after a Git checkout on Windows or Unix-like systems. Run `python verify_archive.py` before using the archived results. `.gitignore` excludes local environments and standard replay folders. Use `CITATION.cff` for software citation metadata; no publication DOI is assigned. Do not add generated replay folders or local credentials to the repository. The code is released under the MIT License; see `LICENSE`.
+
+
+## Extension: Sections 6.10-6.13 (added after v8)
+
+| Script | Section | Archived output (`archive_extension/`) |
+|---|---|---|
+| `collapse_all_methods.py` | 6.10 (replay for nine normalizations) | collapse_all_methods.log |
+| `end_to_end.py` | 5.4 (Corollary 3), 6.11 (selection without an oracle; control run) | end_to_end.csv, end_to_end_control.csv |
+| `magnitude.py`, `make_figure_6.py` | 6.12, Figure 6 | magnitude_summary.csv |
+| `panels.py`, `panels_contrasts.py`, `panels_ties.py` | 6.13, Table 8 | panels_summary.csv, panels_zero_range.csv, panels_contrasts.csv, panels_ties.log |
+| `diagnostic.py` | 6.13 (Theorem 1, unknown roster) | diagnostic.csv |
+
+The rating data are not redistributed here. Obtain them with
+
+```bash
+mkdir panel_data && cd panel_data
+git clone --depth 1 https://github.com/cran/lmerTest
+git clone --depth 1 https://github.com/cran/SensoMineR
+cd .. && python -m pip install pyreadr && python run_extension.py panel_data
+```
+
+These scripts were run with Python 3.13, NumPy 2.5.3 and pyreadr, not with the pinned NumPy 2.3.5. A second run in a clean directory reproduced the CSV files that were compared (magnitude, diagnostic, end_to_end, panels_contrasts) byte for byte. `run_all.py` covers the original experiments only.

@@ -8,3 +8,5 @@ replay/
 replay_*/
 .DS_Store
 Thumbs.db
+# Rating data for run_extension.py (not redistributed)
+panel_data/
