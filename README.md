@@ -1,7 +1,7 @@
 # Robust Normalization for Distributed Multi-Agent Multi-Criteria Decision-Making: Sharp Range Bounds and Exact Floor Calibration
 
 **Manuscript:** Mathematics, FINAL (MDPI author-order revision and final audit)  
-**Authors:** Khamza Eshankulov, Robiya Farmonova, Rashid Nasimov (corresponding author).  
+**Authors:** Khamza Eshankulov, Akramov Vohidjon, Robiya Farmonova, Firuz Nurulloyev, Sadullayev Ibrat Shuxratovich, Rashid Nasimov (corresponding author).  
 **Repository:** https://github.com/bukshitest/robust-multiagent-normalization  
 **Status:** Repository-ready reproduction bundle for the manuscript intended for the Special Issue *Advances in Distributed Decision-Making and Multi-Agent Control* (submission pending). Released under the MIT License (see `LICENSE`). No publication or DOI is claimed.
 
