@@ -1,9 +1,34 @@
-# Robust Normalization for Distributed Multi-Agent Multi-Criteria Decision-Making: Sharp Range Bounds and Exact Floor Calibration
+# Exact Bounds and Calibration of Common Scales in Multi-Criteria Group Decisions with Unreliable Assessors: reproduction package
 
-**Manuscript:** Mathematics, FINAL (MDPI author-order revision and final audit)  
-**Authors:** Khamza Eshankulov, Akramov Vohidjon, Robiya Farmonova, Firuz Nurulloyev, Sadullayev Ibrat Shuxratovich, Rashid Nasimov (corresponding author).  
+**Manuscript:** in preparation for submission to a journal; not yet submitted or published. The earlier working title was *Robust Normalization for Distributed Multi-Agent Multi-Criteria Decision-Making: Sharp Range Bounds and Exact Floor Calibration*.  
+**Authors:** Khamza Eshankulov, Vohidjon Akramov, Robiya Farmonova, Firuz Nurulloyev, Sadullayev Ibrat Shuxratovich, Rashid Nasimov (corresponding author).  
 **Repository:** https://github.com/bukshitest/robust-multiagent-normalization  
-**Status:** Repository-ready reproduction bundle for the manuscript intended for the Special Issue *Advances in Distributed Decision-Making and Multi-Agent Control* (submission pending). Released under the MIT License (see `LICENSE`). No publication or DOI is claimed.
+**License:** MIT (see `LICENSE`). No publication or DOI is claimed.
+
+## Where the results of the current manuscript come from
+
+| Manuscript item | Script | Archived output |
+|---|---|---|
+| Section 6: Tables 2-5, scale search, minimum widths of Fig. 1 | `television_decision.py` | `archive_orp/television_*.csv` |
+| Section 7.1: Table 6 and intervals; Appendix B: further rules, constant ratings | `mean_aggregation_tables.py` (reads `archive/`) | `archive_orp/mean_*.csv` |
+| Section 7.2, Fig. 2 | `magnitude.py`, `make_figures_orp.py` | `archive_extension/magnitude_summary.csv`, `figures/orp_figure_2.pdf` |
+| Fig. 1 | `make_figures_orp.py` | `figures/orp_figure_1.pdf` |
+| Section 7.3, Table 7 | `panels.py`, `panels_contrasts.py` | `archive_extension/panels_*.csv` |
+| Section 6, Step 4: attributes "flickering movement" and "cutting" | `diagnostic.py` | `archive_extension/diagnostic.csv` |
+| Section 7.4 | `decision_stability.py`, `collapse_all_methods.py` | `archive/decision_stability.csv`, `archive_extension/collapse_all_methods.log` |
+| Section 7.5 | `exact_regression.py`, `range_v15.py`, `theory_checks.py` | `archive/exact_results.json`, `archive/range_v15_results.json`, `archive/theory_checks.json` |
+| Table B.1 | `synthetic.py`, `calibration_bootstrap.py`, `experiment_v16.py` | `archive/synthetic_calibration.csv`, `archive/calibration_bootstrap.csv`, `archive/v16_sensitivity.csv` |
+
+To rebuild the results added for the current manuscript (about one minute), download the rating data as described in the last section and run
+
+```bash
+python -m pip install pyreadr
+python run_orp.py panel_data
+```
+
+The script compares its CSV output with `archive_orp/` (tolerance 1e-9). The archived files were produced with Python 3.13.18, NumPy 2.5.3 and pandas 3.0.5.
+
+**Section, table, figure and proposition numbers in the rest of this file refer to the earlier draft.** Material on trust-adaptive aggregation, coordinator-free agreement and the Wine benchmark belongs to that draft and is not part of the current manuscript.
 
 ## Reproduce from scratch
 

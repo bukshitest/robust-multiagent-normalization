@@ -1,0 +1,4 @@
+b,sets,Sharpness_min_width,Sharpness_max_width,Sharpness_max_score_gap,Noise_min_width,Noise_max_width,Noise_max_score_gap,Distortion_min_width,Distortion_max_width,Distortion_max_score_gap,certified_sets,sets_with_changed_choice
+1,8,4.9,7.45,0.1900826446,8.85,9.85,0.058079356,9.15,10.45,0.0692105263,0,1
+2,28,3.5,7.7,0.4263565891,7.9,10.3,0.1314935065,8.55,10.95,0.15668098,0,8
+3,56,2.55,8.85,0.6105263158,6.5,11.05,0.2864864865,6.85,11.6,0.3072783045,0,26

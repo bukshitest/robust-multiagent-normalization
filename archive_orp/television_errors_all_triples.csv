@@ -1,0 +1,10 @@
+b,method,cases,changed_all,changed_unaffected
+1,median_floor,10920,876,297
+1,trimmed,10920,4281,4643
+1,minmax,10920,4228,4600
+2,median_floor,38220,5433,2524
+2,trimmed,38220,14017,16542
+2,minmax,38220,13755,16237
+3,median_floor,76440,15708,8351
+3,trimmed,76440,25681,33155
+3,minmax,76440,24742,32587

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this research software or its archived results, please cite this repository and the associated manuscript when published."
-title: "Robust Normalization for Distributed Multi-Agent Multi-Criteria Decision-Making: Sharp Range Bounds and Exact Floor Calibration — Reproduction Package"
+title: "Exact Bounds and Calibration of Common Scales in Multi-Criteria Group Decisions with Unreliable Assessors — Reproduction Package"
 type: software
 license: MIT
 authors:
@@ -17,8 +17,8 @@ authors:
   - family-names: Nasimov
     given-names: Rashid
 keywords:
-  - distributed decision-making
-  - multi-agent systems
+  - multiple criteria analysis
+  - group decisions
   - robust normalization
   - range calibration
   - reproducibility
