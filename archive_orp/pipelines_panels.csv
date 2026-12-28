@@ -1,0 +1,57 @@
+data,condition,procedure,retained,regret
+Televisions,as recorded,"Median end points, mean score",0.38525,0.052789025
+Televisions,as recorded,"Trimmed min-max, mean score",0.373,0.0552696064
+Televisions,as recorded,"Own scale, mean score",0.4,0.0482370511
+Televisions,as recorded,"Own scale, median score",0.40525,0.0479336746
+Televisions,as recorded,"Median rating, then min-max",0.36325,0.0541331483
+Televisions,as recorded,"Screening, then min-max",0.382,0.0541374031
+Televisions,as recorded,"Median end points, median score",0.37375,0.0541272222
+Televisions,tenfold error,"Median end points, mean score",0.361,0.0573309851
+Televisions,tenfold error,"Trimmed min-max, mean score",0.32975,0.0659329833
+Televisions,tenfold error,"Own scale, mean score",0.4,0.0482370511
+Televisions,tenfold error,"Own scale, median score",0.40525,0.0479336746
+Televisions,tenfold error,"Median rating, then min-max",0.35425,0.0575697026
+Televisions,tenfold error,"Screening, then min-max",0.372,0.0560271351
+Televisions,tenfold error,"Median end points, median score",0.358,0.0572600495
+Chocolates,as recorded,"Median end points, mean score",0.339,0.0477242438
+Chocolates,as recorded,"Trimmed min-max, mean score",0.3286666667,0.0487907318
+Chocolates,as recorded,"Own scale, mean score",0.3391666667,0.0466527968
+Chocolates,as recorded,"Own scale, median score",0.3323333333,0.0470198477
+Chocolates,as recorded,"Median rating, then min-max",0.3218333333,0.0495396722
+Chocolates,as recorded,"Screening, then min-max",0.3335,0.0493006909
+Chocolates,as recorded,"Median end points, median score",0.3186666667,0.0523723182
+Chocolates,tenfold error,"Median end points, mean score",0.3235,0.0518419311
+Chocolates,tenfold error,"Trimmed min-max, mean score",0.2995,0.0572765896
+Chocolates,tenfold error,"Own scale, mean score",0.3391666667,0.0466527968
+Chocolates,tenfold error,"Own scale, median score",0.3323333333,0.0470198477
+Chocolates,tenfold error,"Median rating, then min-max",0.318,0.0509880121
+Chocolates,tenfold error,"Screening, then min-max",0.3298333333,0.0503781986
+Chocolates,tenfold error,"Median end points, median score",0.3131666667,0.053188744
+Creams,as recorded,"Median end points, mean score",0.3743333333,0.0429710683
+Creams,as recorded,"Trimmed min-max, mean score",0.3728333333,0.0432702793
+Creams,as recorded,"Own scale, mean score",0.3816666667,0.0413956408
+Creams,as recorded,"Own scale, median score",0.37,0.0439558073
+Creams,as recorded,"Median rating, then min-max",0.3516666667,0.0459299472
+Creams,as recorded,"Screening, then min-max",0.3706666667,0.0442993615
+Creams,as recorded,"Median end points, median score",0.342,0.0486687671
+Creams,tenfold error,"Median end points, mean score",0.3485,0.0473826111
+Creams,tenfold error,"Trimmed min-max, mean score",0.3241666667,0.0552983249
+Creams,tenfold error,"Own scale, mean score",0.3816666667,0.0413956408
+Creams,tenfold error,"Own scale, median score",0.37,0.0439558073
+Creams,tenfold error,"Median rating, then min-max",0.3313333333,0.0498284899
+Creams,tenfold error,"Screening, then min-max",0.3558333333,0.0466536144
+Creams,tenfold error,"Median end points, median score",0.33,0.0519067087
+Perfumes,as recorded,"Median end points, mean score",0.1771666667,0.0937025769
+Perfumes,as recorded,"Trimmed min-max, mean score",0.173,0.0933868862
+Perfumes,as recorded,"Own scale, mean score",0.1673333333,0.0947399456
+Perfumes,as recorded,"Own scale, median score",0.1596666667,0.0976535975
+Perfumes,as recorded,"Median rating, then min-max",0.158,0.0980302288
+Perfumes,as recorded,"Screening, then min-max",0.1721666667,0.0948983315
+Perfumes,as recorded,"Median end points, median score",0.158,0.099420037
+Perfumes,tenfold error,"Median end points, mean score",0.1701666667,0.0966238456
+Perfumes,tenfold error,"Trimmed min-max, mean score",0.1633333333,0.0962651957
+Perfumes,tenfold error,"Own scale, mean score",0.1673333333,0.0947399456
+Perfumes,tenfold error,"Own scale, median score",0.1596666667,0.0976535975
+Perfumes,tenfold error,"Median rating, then min-max",0.1555,0.1008933083
+Perfumes,tenfold error,"Screening, then min-max",0.1691666667,0.0967102271
+Perfumes,tenfold error,"Median end points, median score",0.1563333333,0.1025650921

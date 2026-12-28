@@ -1,0 +1,22 @@
+data,condition,procedure,retained,regret
+synthetic,none,"Median end points, mean score",0.7666666667,0.0081833804
+synthetic,none,"Trimmed min-max, mean score",0.7572916667,0.008221231
+synthetic,none,"Own scale, mean score",0.8083333333,0.0079850614
+synthetic,none,"Own scale, median score",0.7947916667,0.0082867816
+synthetic,none,"Median rating, then min-max",0.7979166667,0.0074126627
+synthetic,none,"Screening, then min-max",0.721875,0.0110391968
+synthetic,none,"Median end points, median score",0.78125,0.0091323625
+synthetic,minority,"Median end points, mean score",0.7010416667,0.0122172525
+synthetic,minority,"Trimmed min-max, mean score",0.71875,0.0093874076
+synthetic,minority,"Own scale, mean score",0.7395833333,0.0106176186
+synthetic,minority,"Own scale, median score",0.7729166667,0.0094538721
+synthetic,minority,"Median rating, then min-max",0.678125,0.0168686317
+synthetic,minority,"Screening, then min-max",0.621875,0.0258676972
+synthetic,minority,"Median end points, median score",0.653125,0.0202893231
+synthetic,half or more,"Median end points, mean score",0.4447916667,0.0400365692
+synthetic,half or more,"Trimmed min-max, mean score",0.7020833333,0.0100429333
+synthetic,half or more,"Own scale, mean score",0.69375,0.0154864642
+synthetic,half or more,"Own scale, median score",0.553125,0.0423749795
+synthetic,half or more,"Median rating, then min-max",0.5802083333,0.0387015807
+synthetic,half or more,"Screening, then min-max",0.4385416667,0.0567181312
+synthetic,half or more,"Median end points, median score",0.4041666667,0.0579709547
