@@ -7,26 +7,24 @@
 
 ## Where the results of the current manuscript come from
 
-| Manuscript item | Script | Archived output |
+| Manuscript item | Script | Output |
 |---|---|---|
-| Section 6: Tables 2-5, scale search, minimum widths of Fig. 1 | `television_decision.py` | `archive_orp/television_*.csv` |
-| Section 7.1: Table 6 and intervals; Appendix B: further rules, constant ratings | `mean_aggregation_tables.py` (reads `archive/`) | `archive_orp/mean_*.csv` |
-| Section 7.2, Fig. 2 | `magnitude.py`, `make_figures_orp.py` | `archive_extension/magnitude_summary.csv`, `figures/orp_figure_2.pdf` |
-| Fig. 1 | `make_figures_orp.py` | `figures/orp_figure_1.pdf` |
-| Section 7.3, Table 7 | `panels.py`, `panels_contrasts.py` | `archive_extension/panels_*.csv` |
-| Section 6, Step 4: attributes "flickering movement" and "cutting" | `diagnostic.py` | `archive_extension/diagnostic.csv` |
-| Section 7.4 | `decision_stability.py`, `collapse_all_methods.py` | `archive/decision_stability.csv`, `archive_extension/collapse_all_methods.log` |
-| Section 7.5 | `exact_regression.py`, `range_v15.py`, `theory_checks.py` | `archive/exact_results.json`, `archive/range_v15_results.json`, `archive/theory_checks.json` |
-| Table B.1 | `synthetic.py`, `calibration_bootstrap.py`, `experiment_v16.py` | `archive/synthetic_calibration.csv`, `archive/calibration_bootstrap.csv`, `archive/v16_sensitivity.csv` |
+| Section 6: Fig. 1, Tables 2-4 (fully synthetic university platform example) | `orp_v4/University_case/ORP_university_case.py` | `orp_v4/University_case/` |
+| Section 6, Step 7: check over 200 further seeds | `code/university_seed_check.py` | `archive_orp/university_seed_check.csv` |
+| Section 7.1: Table 5; Appendix B: further rules, constant ratings | `code/mean_aggregation_tables.py` (reads `archive/`) | `archive_orp/mean_summary.csv`, `archive_orp/mean_constant_ratings.csv` |
+| Section 7.1: bootstrap intervals | `orp_v4/Verification/verify_synthetic.py` | `orp_v4/Verification/synthetic_verification.json` |
+| Section 7.2, Fig. 2 | `code/magnitude.py`, `orp_v4/Verification/plot_magnitude.py` | `archive_extension/magnitude_summary.csv` |
+| Section 7.3, Table 6 | `code/panels.py`, `code/panels_contrasts.py` | `archive_extension/panels_*.csv`, `orp_v4/Public_panel_replay/` |
+| Section 7.4 | `code/decision_stability.py`, `code/collapse_all_methods.py` | `archive/decision_stability.csv`, `archive_extension/collapse_all_methods.log` |
+| Section 7.5 | `code/exact_regression.py`, `code/range_v15.py`, `code/theory_checks.py` | `archive/exact_results.json`, `archive/range_v15_results.json`, `archive/theory_checks.json` |
+| Table B.1 | `code/synthetic.py`, `code/calibration_bootstrap.py`, `code/experiment_v16.py` | `archive/synthetic_calibration.csv`, `archive/calibration_bootstrap.csv`, `archive/v16_sensitivity.csv` |
 
-To rebuild the results added for the current manuscript (about one minute), download the rating data as described in the last section and run
+The university example contains no records of a real university, platform or expert. The `orp_v4/` folder has its own README with the replay instructions. The two scripts added in `code/` for this manuscript run from an empty directory; `REPO` is the path of this repository:
 
 ```bash
-python -m pip install pyreadr
-python run_orp.py panel_data
+SYNTHETIC_ARCHIVE=REPO/archive python REPO/code/mean_aggregation_tables.py
+python REPO/code/university_seed_check.py REPO/orp_v4/University_case/ORP_university_case.py
 ```
-
-The script compares its CSV output with `archive_orp/` (tolerance 1e-9). The archived files were produced with Python 3.13.18, NumPy 2.5.3 and pandas 3.0.5.
 
 **Section, table, figure and proposition numbers in the rest of this file refer to the earlier draft.** Material on trust-adaptive aggregation, coordinator-free agreement and the Wine benchmark belongs to that draft and is not part of the current manuscript.
 
