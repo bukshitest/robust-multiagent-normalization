@@ -1,7 +1,7 @@
 # Exact Bounds and Calibration of Common Scales in Multi-Criteria Group Decisions with Unreliable Assessors: reproduction package
 
 **Manuscript:** in preparation for submission to a journal; not yet submitted or published. The earlier working title was *Robust Normalization for Distributed Multi-Agent Multi-Criteria Decision-Making: Sharp Range Bounds and Exact Floor Calibration*.  
-**Authors:** Khamza Eshankulov (corresponding author), Vohidjon Akramov, Robiya Farmonova, Firuz Nurulloyev, Sadullayev Ibrat Shuxratovich, Rashid Nasimov.  
+**Authors:** Khamza Eshankulov, Vohidjon Akramov, Robiya Farmonova, Firuz Nurulloyev, Sadullayev Ibrat Shuxratovich, Rashid Nasimov (corresponding author).  
 **Repository:** https://github.com/bukshitest/robust-multiagent-normalization  
 **License:** MIT (see `LICENSE`). No publication or DOI is claimed.
 
