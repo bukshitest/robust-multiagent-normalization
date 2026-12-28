@@ -1,0 +1,43 @@
+data,condition,procedure,retained,regret
+magnitude,"all criteria, 10 spans","Median end points, mean score",0.784375,0.0063268605
+magnitude,"all criteria, 10 spans","Trimmed min-max, mean score",0.9239583333,0.0004492895
+magnitude,"all criteria, 10 spans","Own scale, mean score",0.9760416667,2.29716e-05
+magnitude,"all criteria, 10 spans","Own scale, median score",0.965625,5.56516e-05
+magnitude,"all criteria, 10 spans","Median rating, then min-max",0.965625,6.9548e-05
+magnitude,"all criteria, 10 spans","Screening, then min-max",0.878125,0.0017342427
+magnitude,"all criteria, 10 spans","Median end points, median score",0.9302083333,0.0009658574
+magnitude,"all criteria, 1000 spans","Median end points, mean score",0.784375,0.0063268605
+magnitude,"all criteria, 1000 spans","Trimmed min-max, mean score",0.9364583333,0.0004247449
+magnitude,"all criteria, 1000 spans","Own scale, mean score",0.9760416667,2.29716e-05
+magnitude,"all criteria, 1000 spans","Own scale, median score",0.965625,5.56516e-05
+magnitude,"all criteria, 1000 spans","Median rating, then min-max",0.965625,6.9548e-05
+magnitude,"all criteria, 1000 spans","Screening, then min-max",0.878125,0.0017342427
+magnitude,"all criteria, 1000 spans","Median end points, median score",0.9302083333,0.0009658574
+magnitude,"all criteria, nearly flat","Median end points, mean score",0.8052083333,0.0058404104
+magnitude,"all criteria, nearly flat","Trimmed min-max, mean score",0.8302083333,0.0021786081
+magnitude,"all criteria, nearly flat","Own scale, mean score",0.6822916667,0.0068177909
+magnitude,"all criteria, nearly flat","Own scale, median score",0.9604166667,9.79494e-05
+magnitude,"all criteria, nearly flat","Median rating, then min-max",0.7645833333,0.0086554346
+magnitude,"all criteria, nearly flat","Screening, then min-max",0.8614583333,0.0027381213
+magnitude,"all criteria, nearly flat","Median end points, median score",0.7552083333,0.0094496209
+magnitude,"one criterion, 10 spans","Median end points, mean score",0.6302083333,0.013084295
+magnitude,"one criterion, 10 spans","Trimmed min-max, mean score",0.3052083333,0.0720930685
+magnitude,"one criterion, 10 spans","Own scale, mean score",0.9760416667,2.29716e-05
+magnitude,"one criterion, 10 spans","Own scale, median score",0.965625,5.56516e-05
+magnitude,"one criterion, 10 spans","Median rating, then min-max",0.9541666667,0.0001046146
+magnitude,"one criterion, 10 spans","Screening, then min-max",0.8635416667,0.0022429119
+magnitude,"one criterion, 10 spans","Median end points, median score",0.925,0.0008478178
+magnitude,"one criterion, 1000 spans","Median end points, mean score",0.6302083333,0.013084295
+magnitude,"one criterion, 1000 spans","Trimmed min-max, mean score",0.29375,0.0765184704
+magnitude,"one criterion, 1000 spans","Own scale, mean score",0.9760416667,2.29716e-05
+magnitude,"one criterion, 1000 spans","Own scale, median score",0.965625,5.56516e-05
+magnitude,"one criterion, 1000 spans","Median rating, then min-max",0.9541666667,0.0001046146
+magnitude,"one criterion, 1000 spans","Screening, then min-max",0.8635416667,0.0022429119
+magnitude,"one criterion, 1000 spans","Median end points, median score",0.925,0.0008478178
+magnitude,"one criterion, nearly flat","Median end points, mean score",0.6739583333,0.0096821799
+magnitude,"one criterion, nearly flat","Trimmed min-max, mean score",0.665625,0.0083531808
+magnitude,"one criterion, nearly flat","Own scale, mean score",0.7885416667,0.0038770632
+magnitude,"one criterion, nearly flat","Own scale, median score",0.9604166667,8.49101e-05
+magnitude,"one criterion, nearly flat","Median rating, then min-max",0.834375,0.0045673067
+magnitude,"one criterion, nearly flat","Screening, then min-max",0.8104166667,0.0051174714
+magnitude,"one criterion, nearly flat","Median end points, median score",0.8270833333,0.0053843907

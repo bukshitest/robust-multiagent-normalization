@@ -1,0 +1,15 @@
+data,condition,procedure,retained,regret
+Student writing,as recorded,"Median end points, mean score",0.6846666667,0.012445961
+Student writing,as recorded,"Trimmed min-max, mean score",0.679,0.0126857905
+Student writing,as recorded,"Own scale, mean score",0.6871666667,0.0121002512
+Student writing,as recorded,"Own scale, median score",0.6523333333,0.0155672221
+Student writing,as recorded,"Median rating, then min-max",0.6233333333,0.0170270048
+Student writing,as recorded,"Screening, then min-max",0.6836666667,0.0124415064
+Student writing,as recorded,"Median end points, median score",0.6221666667,0.0171881093
+Student writing,tenfold error,"Median end points, mean score",0.6768333333,0.0132979448
+Student writing,tenfold error,"Trimmed min-max, mean score",0.662,0.0143665998
+Student writing,tenfold error,"Own scale, mean score",0.6871666667,0.0121002512
+Student writing,tenfold error,"Own scale, median score",0.6523333333,0.0155672221
+Student writing,tenfold error,"Median rating, then min-max",0.6116666667,0.0183795018
+Student writing,tenfold error,"Screening, then min-max",0.6711666667,0.0134962389
+Student writing,tenfold error,"Median end points, median score",0.611,0.0184795242

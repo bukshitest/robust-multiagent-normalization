@@ -1,0 +1,9 @@
+{
+  "exact_interval_configurations": 11649,
+  "strict_lower_bounds": 550,
+  "sensitivity_cases": 200000,
+  "score_checks": 6800,
+  "floor_checks": 6800,
+  "endpoint_checks": 6800,
+  "violations": 0
+}

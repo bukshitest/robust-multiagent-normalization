@@ -1,0 +1,4 @@
+b,corollary,safe_fixed,safe_all,reversible_fixed,reversible_all,floor_inactive,corollary_every,safe_fixed_every,safe_all_every,tenfold_median,tenfold_trimmed,tenfold_minmax
+1,0.111429,0.940857,0.076571,0.059143,0.923429,0.873286,0.014,0.739,0.018,0.027571,0.109071,0.101679
+2,0.008048,0.857429,0.0,0.142571,1.0,0.655143,0.0,0.35,0.0,0.044036,0.09606,0.088655
+3,0.000657,0.715171,0.0,0.284829,1.0,0.3234,0.0,0.117,0.0,0.0566,0.083693,0.076436

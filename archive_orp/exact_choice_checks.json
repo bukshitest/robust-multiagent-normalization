@@ -1,0 +1,8 @@
+{
+ "panels": 2000,
+ "rival checks": 12080,
+ "reversals found by search": 3952,
+ "odd panels: predicted reversals": 1985,
+ "odd panels: realized by explicit ratings": 1985,
+ "violations": 0
+}

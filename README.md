@@ -1,9 +1,44 @@
-# Robust Normalization for Distributed Multi-Agent Multi-Criteria Decision-Making: Sharp Range Bounds and Exact Floor Calibration
+# Exact Bounds and Calibration of Common Scales in Multi-Criteria Group Decisions with Unreliable Assessors: reproduction package
 
-**Manuscript:** Mathematics, FINAL (MDPI author-order revision and final audit)  
-**Authors:** Khamza Eshankulov, Akramov Vohidjon, Robiya Farmonova, Firuz Nurulloyev, Sadullayev Ibrat Shuxratovich, Rashid Nasimov (corresponding author).  
+**Manuscript:** in preparation for submission to a journal; not yet submitted or published. The earlier working title was *Robust Normalization for Distributed Multi-Agent Multi-Criteria Decision-Making: Sharp Range Bounds and Exact Floor Calibration*.  
+**Authors:** Khamza Eshankulov, Vohidjon Akramov, Robiya Farmonova, Firuz Nurulloyev, Sadullayev Ibrat Shuxratovich, Rashid Nasimov (corresponding author).  
 **Repository:** https://github.com/bukshitest/robust-multiagent-normalization  
-**Status:** Repository-ready reproduction bundle for the manuscript intended for the Special Issue *Advances in Distributed Decision-Making and Multi-Agent Control* (submission pending). Released under the MIT License (see `LICENSE`). No publication or DOI is claimed.
+**License:** MIT (see `LICENSE`). No publication or DOI is claimed.
+
+## Where the results of the current manuscript come from
+
+| Manuscript item | Script | Output |
+|---|---|---|
+| Section 6.1: Fig. 1, Tables 3-5 (fully synthetic university platform example) | `orp_v4/University_case/ORP_university_case.py` | `orp_v4/University_case/` |
+| Section 6.1, Step 7: check over 200 further seeds | `code/university_seed_check.py` | `archive_orp/university_seed_check.csv` |
+| Section 5.5 (Algorithm 1, Theorem 2, Proposition 7) | `code/exact_choice.py` | |
+| Section 6.1, Step 6 and Section 6.2, Table 6: exact test of the choice | `code/decision_robustness.py`, `code/writing_case.py` | `archive_orp/robustness_*.csv` |
+| Section 7.1: Table 7; Appendix B: further rules, constant ratings | `code/mean_aggregation_tables.py` (reads `archive/`) | `archive_orp/mean_summary.csv`, `archive_orp/mean_constant_ratings.csv` |
+| Section 7.1: bootstrap intervals | `orp_v4/Verification/verify_synthetic.py` | `orp_v4/Verification/synthetic_verification.json` |
+| Section 7.2, Fig. 2 | `code/magnitude.py`, `orp_v4/Verification/plot_magnitude.py` | `archive_extension/magnitude_summary.csv` |
+| Section 7.3, Table 8 | `code/panels.py`, `code/panels_contrasts.py` | `archive_extension/panels_*.csv`, `orp_v4/Public_panel_replay/` |
+| Section 7.4, Table 9: complete procedures and intervals | `code/pipeline_comparison.py`, `code/pipeline_contrasts.py` | `archive_orp/pipelines_*.csv` |
+| Section 7.5 | `code/decision_stability.py`, `code/collapse_all_methods.py` | `archive/decision_stability.csv`, `archive_extension/collapse_all_methods.log` |
+| Section 7.6 | `code/exact_regression.py`, `code/range_v15.py`, `code/theory_checks.py` | `archive/exact_results.json`, `archive/range_v15_results.json`, `archive/theory_checks.json` |
+| Section 7.6: random checks of Theorem 2 and Proposition 7 | `code/check_exact_choice.py` | `archive_orp/exact_choice_checks.json` |
+| Section 8.1, Fig. 3 | `code/make_figure_3.py` | |
+| Table B.1 | `code/synthetic.py`, `code/calibration_bootstrap.py`, `code/experiment_v16.py` | `archive/synthetic_calibration.csv`, `archive/calibration_bootstrap.csv`, `archive/v16_sensitivity.csv` |
+
+The university example contains no records of a real university, platform or expert. The `orp_v4/` folder has its own README with the replay instructions. The scripts added in `code/` for this manuscript run from an empty directory; `REPO` is the path of this repository:
+
+```bash
+SYNTHETIC_ARCHIVE=REPO/archive python REPO/code/mean_aggregation_tables.py
+python REPO/code/university_seed_check.py REPO/orp_v4/University_case/ORP_university_case.py
+python REPO/code/check_exact_choice.py
+python REPO/code/decision_robustness.py university REPO/orp_v4/University_case/ORP_university_synthetic_ratings.csv
+python REPO/code/decision_robustness.py writing   # also: small
+python REPO/code/pipeline_comparison.py synthetic # also: magnitude, panels, writing
+python REPO/code/pipeline_contrasts.py
+```
+
+The `writing`, `small` and `panels` parts read public data that are not redistributed here: `data.immer04a` from the CRAN package immer 1.5-13 (GPL >= 2) and the lmerTest and SensoMineR data. Set `PANEL_DATA` to a directory that contains the unpacked packages as `immer/`, `lmerTest/` and `SensoMineR/`; `pyreadr` is needed to read them.
+
+**Section, table, figure and proposition numbers in the rest of this file refer to the earlier draft.** Material on trust-adaptive aggregation, coordinator-free agreement and the Wine benchmark belongs to that draft and is not part of the current manuscript.
 
 ## Reproduce from scratch
 

@@ -1,0 +1,34 @@
+dataset,condition,K,zero
+Televisions,clean,3,0
+Televisions,straight-lining,3,18
+Televisions,unit error,3,0
+Televisions,clean,5,0
+Televisions,straight-lining,5,6
+Televisions,unit error,5,0
+Chocolates,clean,3,28
+Chocolates,straight-lining,3,47
+Chocolates,unit error,3,28
+Chocolates,clean,5,2
+Chocolates,straight-lining,5,11
+Chocolates,unit error,5,2
+Chocolates,clean,7,1
+Chocolates,straight-lining,7,3
+Chocolates,unit error,7,1
+Creams,clean,3,4
+Creams,straight-lining,3,18
+Creams,unit error,3,4
+Creams,clean,5,2
+Creams,straight-lining,5,4
+Creams,unit error,5,2
+Creams,clean,7,0
+Creams,straight-lining,7,1
+Creams,unit error,7,0
+Perfumes,clean,3,0
+Perfumes,straight-lining,3,39
+Perfumes,unit error,3,0
+Perfumes,clean,5,0
+Perfumes,straight-lining,5,22
+Perfumes,unit error,5,0
+Perfumes,clean,7,0
+Perfumes,straight-lining,7,9
+Perfumes,unit error,7,0
