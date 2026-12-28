@@ -1,0 +1,38 @@
+{
+  "original_repo_revision": "26349b892d6e6e86edcf6b7ac15bcad39600631d",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "pyreadr": "0.5.9",
+  "narwhals": "2.31.0",
+  "data_sources": {
+    "lmerTest": {
+      "version": "3.2-1",
+      "revision": "a90e9399c9c7569bd6fdf9e24a48f308ac782f0c",
+      "zip_sha256": "09543beb05f8a1702637f2ac864739d8db998b1f4127cd013648ccab10515378",
+      "source_url": "https://github.com/cran/lmerTest/tree/a90e9399c9c7569bd6fdf9e24a48f308ac782f0c",
+      "download_url": "https://github.com/cran/lmerTest/archive/a90e9399c9c7569bd6fdf9e24a48f308ac782f0c.zip",
+      "license": "GPL (>= 2), as stated in package DESCRIPTION",
+      "raw_file_sha256": {
+        "data/TVbo.rda": "4180cff44258d9efcf01aa2b8d16594e399760242abe1d0ad1ddfa1dff7478f9"
+      }
+    },
+    "SensoMineR": {
+      "version": "1.28",
+      "revision": "c9a159cb445e538c953d27de54288897882b3c91",
+      "zip_sha256": "c6c6493e210a23754b052bb2a545b6fc35a1185a00d98818a6cb4ec4b7021690",
+      "source_url": "https://github.com/cran/SensoMineR/tree/c9a159cb445e538c953d27de54288897882b3c91",
+      "download_url": "https://github.com/cran/SensoMineR/archive/c9a159cb445e538c953d27de54288897882b3c91.zip",
+      "license": "GPL (>= 2), as stated in package DESCRIPTION",
+      "raw_file_sha256": {
+        "data/chocolates.rda": "7a6038b239254a4d689ffb307420708c1e16dc93f81fb4b92effb3498e988e92",
+        "data/cream_id.rda": "f5f7e7c18ac44eae786e1882b69804e5973881d2c367069fc4e6e96c57978eb7",
+        "data/perfume_ideal.rda": "27ea98f36417ab8aff5fdab9dd109fc946e7ebe024c8c92ba81e69d8c9609dd1"
+      }
+    }
+  },
+  "panel_seed": 2026122401,
+  "bootstrap_seed": 2026122403,
+  "draws_per_dataset_size": 2000,
+  "bootstrap_resamples_per_stratum": 2000
+}

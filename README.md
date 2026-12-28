@@ -36,7 +36,7 @@ python REPO/code/pipeline_comparison.py synthetic # also: magnitude, panels, wri
 python REPO/code/pipeline_contrasts.py
 ```
 
-The `writing`, `small` and `panels` parts read public data that are not redistributed here: `data.immer04a` from the CRAN package immer 1.5-13 (GPL >= 2) and the lmerTest and SensoMineR data. Set `PANEL_DATA` to a directory that contains the unpacked packages as `immer/`, `lmerTest/` and `SensoMineR/`; `pyreadr` is needed to read them. The files in `orp_v4/` use the table numbers of an earlier version of the manuscript; the table above gives the current numbers.
+The `writing`, `small` and `panels` parts read public data that are not redistributed here: `data.immer04a` from the CRAN package immer 1.5-13 (GPL >= 2) and the lmerTest and SensoMineR data. Set `PANEL_DATA` to a directory that contains the unpacked packages as `immer/`, `lmerTest/` and `SensoMineR/`; `pyreadr` is needed to read them.
 
 **Section, table, figure and proposition numbers in the rest of this file refer to the earlier draft.** Material on trust-adaptive aggregation, coordinator-free agreement and the Wine benchmark belongs to that draft and is not part of the current manuscript.
 
