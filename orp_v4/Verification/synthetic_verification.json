@@ -1,0 +1,64 @@
+{
+  "calibration": {
+    "rows": 6048,
+    "max_abs_difference": {
+      "loss": 9.71445146547012e-17
+    }
+  },
+  "comparator_calibration": {
+    "rows": 19872,
+    "max_abs_difference": {
+      "loss": 9.71445146547012e-17
+    }
+  },
+  "chosen_floor": 0.02,
+  "chosen_comparators": {
+    "Median\u2013IQR": 1.5,
+    "Median\u2013MAD": 3.0,
+    "Trimmed min\u2013max": 1.0,
+    "Regularized pooled quantiles": 0.01
+  },
+  "test": {
+    "rows": 25920,
+    "max_abs_difference": {
+      "mae": 9.8879238130678e-17,
+      "retained": 0.0,
+      "regret": 9.8879238130678e-17
+    }
+  },
+  "sensitivity": {
+    "rows": 20160,
+    "max_abs_difference": {
+      "mae": 9.8879238130678e-17,
+      "retained": 0.0,
+      "regret": 9.8879238130678e-17,
+      "activation": 0.0
+    }
+  },
+  "paired_bootstrap": {
+    "seed": 2026121516,
+    "replicates": 2000,
+    "metric_order": [
+      "mae",
+      "retained",
+      "regret"
+    ],
+    "difference": [
+      -0.04386625921901284,
+      -0.017708333333333333,
+      0.002829844973122573
+    ],
+    "ci95": [
+      [
+        -0.045628257962746756,
+        -0.042708333333333334,
+        0.0014995138023932205
+      ],
+      [
+        -0.04207396973830467,
+        0.0062760416666665245,
+        0.0041768740495549475
+      ]
+    ]
+  }
+}

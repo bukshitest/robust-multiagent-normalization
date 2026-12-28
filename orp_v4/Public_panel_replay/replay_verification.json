@@ -1,0 +1,53 @@
+{
+  "summary": {
+    "rows": 108,
+    "max_absolute_difference": {
+      "mae": 0.0,
+      "retained": 0.0,
+      "regret": 0.0,
+      "change_tiny": 0.0,
+      "change_small": 0.0,
+      "zero": 0.0,
+      "active": 0.0
+    },
+    "all_close_1e-12": true
+  },
+  "zero_range": {
+    "rows": 33,
+    "exact_match": true,
+    "clean_zero_panels": 37
+  },
+  "contrasts": {
+    "rows": 48,
+    "exact_match_at_reported_precision": true,
+    "changed_rows": 0
+  },
+  "design": {
+    "distinct_sample_draws": 22000,
+    "per_dataset": {
+      "Chocolates": 6000,
+      "Creams": 6000,
+      "Perfumes": 6000,
+      "Televisions": 4000
+    },
+    "conditions": 3,
+    "methods": 9,
+    "method_condition_rows": 594000,
+    "nonfinite_mae_or_regret": 0
+  },
+  "floor_retention": {
+    "max_abs_dataset_condition_pp": 0.03333333333333521,
+    "max_abs_pooled_pp": 0.009090909090908594
+  },
+  "manuscript_table6": {
+    "cells_matched": 24,
+    "cells_total": 24,
+    "exact_match_at_reported_precision": true
+  },
+  "sha256": {
+    "panels.csv.gz": "f2d3c40ea81f0e0bf3e5033f80e3b009825d6efcbf2954ddd1a913ac3848c465",
+    "panels_summary.csv": "af33ee14d10fa3d9baab4594e79f623c5e0dfe07488c5a9ffa82950f7f1dc8ad",
+    "panels_contrasts.csv": "163b593523863b3a0c37e4f7e1ec38f9db0ec2bd6997d766e7a2769e69a36a81",
+    "panels_zero_range.csv": "2eab287efc413ebaecb8ae19fa86b980800e4e1a98408b538863eadee76fb8b3"
+  }
+}
