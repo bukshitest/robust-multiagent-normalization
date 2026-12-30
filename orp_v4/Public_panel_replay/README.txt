@@ -1,6 +1,6 @@
 PUBLIC RATING DATA REPLAY
 The original code was executed unchanged on original R data. No synthetic data were substituted for the four public datasets. Public datasets themselves are not redistributed here; download the exact public CRAN package source revisions in environment_and_sources.json (including source URLs, licenses and individual raw file SHA-256 hashes).
-1. Extract Original_GitHub_Archive_26349b8.zip. Let REPO be the absolute path to the extracted repository. Run python verify_archive.py from REPO to check its manifest.
+1. Let REPO be the absolute path of this repository. Run python verify_archive.py from REPO to check its manifest.
 2. Download the two package archives specified in environment_and_sources.json and extract/rename their root directories to DATA_DIR/lmerTest and DATA_DIR/SensoMineR. Confirm the raw data paths and file SHA-256 values in the JSON. Set PANEL_DATA to the absolute DATA_DIR (Linux/macOS: export PANEL_DATA=/absolute/path; Windows PowerShell: $env:PANEL_DATA='C:\absolute\path').
 3. Install dependencies in a Python 3.12 environment: python -m pip install -r requirements_panel_replay.txt. Install python-docx if checking manuscript Table 8.
 4. Create an empty replay directory, change into it and execute:

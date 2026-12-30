@@ -1,6 +1,6 @@
-"""Section 6: which choices survive every replacement of b assessors?
+"""Section 6: which primary minimizers cannot be strictly overtaken?
 
-For every set of b assessors the script applies Corollary 2 (sufficient) and the exact test of Theorem 2, first for
+For every set of b assessors the script applies Corollary 2 (sufficient) and the strict-overtaking test of Theorem 2, first for
 the average of the unaffected assessors (scale effect alone), then with the replaced assessors' own scores averaged.
 Usage: PANEL_DATA=... python decision_robustness.py university RATINGS.csv | writing | small"""
 import csv
@@ -53,6 +53,8 @@ def examine(job):
             built = interval_search(A, b, w, tau, cost, x)
             assert built <= set(rivals)
         key = 'all' if everyone else 'fixed'
+        # Historical CSV field 'safe' means no strict primary overtaking,
+        # not necessarily a unique winner under the secondary tie-break.
         out[f'safe_{key}'], out[f'reversible_{key}'] = not rivals, bool(built)
         if not everyone:
             out['corollary'] = corollary(A, b, w, tau, cost, S[1] - S[0])

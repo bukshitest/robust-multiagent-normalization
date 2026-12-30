@@ -1,7 +1,7 @@
 # Exact Bounds and Calibration of Common Scales in Multi-Criteria Group Decisions with Unreliable Assessors: reproduction package
 
 **Manuscript:** in preparation for submission to a journal; not yet submitted or published. The earlier working title was *Robust Normalization for Distributed Multi-Agent Multi-Criteria Decision-Making: Sharp Range Bounds and Exact Floor Calibration*.  
-**Authors:** Khamza Eshankulov, Sharif Baratov, Vohidjon Akramov, Robiya Farmonova, Firuz Nurulloyev, Sadullayev Ibrat Shuxratovich, Rashid Nasimov (corresponding author).  
+**Authors:** Khamza Eshankulov, Sharif Baratov, Dilnavoz Sodikova, Robiya Farmonova, Firuz Nurulloyev, Sadullayev Ibrat Shuxratovich, Rashid Nasimov (corresponding author).  
 **Repository:** https://github.com/bukshitest/robust-multiagent-normalization  
 **License:** MIT (see `LICENSE`). No publication or DOI is claimed.
 
@@ -20,6 +20,7 @@
 | Section 7.4, Table 9: complete procedures and intervals | `code/pipeline_comparison.py`, `code/pipeline_contrasts.py` | `archive_orp/pipelines_*.csv` |
 | Section 7.5 | `code/decision_stability.py`, `code/collapse_all_methods.py` | `archive/decision_stability.csv`, `archive_extension/collapse_all_methods.log` |
 | Section 7.6 | `code/exact_regression.py`, `code/range_v15.py`, `code/theory_checks.py` | `archive/exact_results.json`, `archive/range_v15_results.json`, `archive/theory_checks.json` |
+| Sections 5.5, 6.1 and 7.6: strict overtaking versus ties, uniqueness counts, endpoint scan | `code/check_tie_boundary.py` | `archive_orp/tie_boundary_checks.json` |
 | Section 7.6: random checks of Theorem 2 and Proposition 7 | `code/check_exact_choice.py` | `archive_orp/exact_choice_checks.json` |
 | Section 8.1, Fig. 3 | `code/make_figure_3.py` | |
 | Table B.1 | `code/synthetic.py`, `code/calibration_bootstrap.py`, `code/experiment_v16.py` | `archive/synthetic_calibration.csv`, `archive/calibration_bootstrap.csv`, `archive/v16_sensitivity.csv` |
@@ -29,7 +30,8 @@ The university example contains no records of a real university, platform or exp
 ```bash
 SYNTHETIC_ARCHIVE=REPO/archive python REPO/code/mean_aggregation_tables.py
 python REPO/code/university_seed_check.py REPO/orp_v4/University_case/ORP_university_case.py
-python REPO/code/check_exact_choice.py
+python REPO/code/check_exact_choice.py            # 2,000 panels; argument 25: 100 panels
+python REPO/code/check_tie_boundary.py
 python REPO/code/decision_robustness.py university REPO/orp_v4/University_case/ORP_university_synthetic_ratings.csv
 python REPO/code/decision_robustness.py writing   # also: small
 python REPO/code/pipeline_comparison.py synthetic # also: magnitude, panels, writing
@@ -37,6 +39,8 @@ python REPO/code/pipeline_contrasts.py
 ```
 
 The `writing`, `small` and `panels` parts read public data that are not redistributed here: `data.immer04a` from the CRAN package immer 1.5-13 (GPL >= 2) and the lmerTest and SensoMineR data. Set `PANEL_DATA` to a directory that contains the unpacked packages as `immer/`, `lmerTest/` and `SensoMineR/`; `pyreadr` is needed to read them.
+
+The columns `safe_fixed` and `safe_all` in `archive_orp/robustness_*.csv` count sets for which no alternative strictly overtakes the selected one on the primary objective. They do not exclude ties; `potential_competitors` in `code/exact_choice.py` flags possible ties. `archive_orp/revision_random_100.json` is an additional run of the random checks on 100 panels.
 
 **Section, table, figure and proposition numbers in the rest of this file refer to the earlier draft.** Material on trust-adaptive aggregation, coordinator-free agreement and the Wine benchmark belongs to that draft and is not part of the current manuscript.
 

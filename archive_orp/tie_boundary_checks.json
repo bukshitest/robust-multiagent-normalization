@@ -1,0 +1,40 @@
+{
+  "tie_example": {
+    "baseline_choice": "B",
+    "after_tie_break": "A",
+    "strict_overtakers": [],
+    "potential_competitors": [
+      "A"
+    ],
+    "certificate": "not unique"
+  },
+  "unique_primary_control": "passed",
+  "strict_subset_check": "passed",
+  "scan_equivalence_cases": 2000,
+  "university": [
+    {
+      "b": 1,
+      "sets": 8,
+      "no_strict_fixed": 8,
+      "no_strict_all": 2,
+      "unique_fixed": 8,
+      "unique_all": 1
+    },
+    {
+      "b": 2,
+      "sets": 28,
+      "no_strict_fixed": 28,
+      "no_strict_all": 0,
+      "unique_fixed": 28,
+      "unique_all": 0
+    },
+    {
+      "b": 3,
+      "sets": 56,
+      "no_strict_fixed": 56,
+      "no_strict_all": 0,
+      "unique_fixed": 56,
+      "unique_all": 0
+    }
+  ]
+}

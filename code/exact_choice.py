@@ -20,12 +20,20 @@ TOL = 1e-10
 def scan_width(l, u, b):
     """Algorithm 1: exact minimum width for the fixed intervals [l_i, u_i] and b replaceable assessors."""
     k = len(l) + b
-    g = lambda c: (c >= (k + 1) // 2) + (c >= k // 2 + 1)
-    z = np.unique(np.r_[l, u])
+    r1, r2 = (k + 1) // 2, k // 2 + 1
+    def g(c):
+        return int(c >= r1) + int(c >= r2)
+    # Sort the endpoints once, group tied endpoints and update cumulative counts.
+    # np.unique sorts in O(h log h); the following scan is O(h).
+    values, inverse = np.unique(np.r_[l, u], return_inverse=True)
+    lower_counts = np.bincount(inverse[:len(l)], minlength=len(values))
+    upper_counts = np.bincount(inverse[len(l):], minlength=len(values))
+    A = B = 0
     total = 0.0
-    for lo, hi in zip(z, z[1:]):
-        a, c = int((l <= lo).sum()), int((u <= lo).sum())
-        total += (hi - lo) * min(g(a) - g(c), g(a + b) - g(c + b))
+    for i, (left, right) in enumerate(zip(values, values[1:])):
+        A += int(lower_counts[i])
+        B += int(upper_counts[i])
+        total += (right - left) * min(g(A) - g(B), g(A + b) - g(B + b))
     return total / 2
 
 
@@ -152,6 +160,29 @@ class Criterion:
                     return self._ends(part[int(gap.argmax())])
         return None
 
+    def reaches(self, x, rival, level):
+        """Conservative numerical feasibility of both NON-STRICT inequalities.
+
+        At a candidate scale, F_rival >= F_x and max(F)-F_x >= level.
+        Expanding closed halfspaces by TOL deliberately treats near ties as
+        potential competitors, rather than certifying uniqueness from rounding.
+        This is not a secondary tie-break test.
+        """
+        n = self.A.shape[1]
+        high = [y for y in range(n) if y != x]
+        G = self._mix(self.table, high)
+        gap, lead = G[:, :n].max(1) - G[:, x], G[:, rival] - G[:, x]
+        if gap.max() < level - TOL or lead.max() < -TOL:
+            return False
+        if np.any((lead >= -TOL) & (gap >= level - TOL)):
+            return True
+        for F in self.cells:
+            F = self._mix(F, high)
+            part = clip(F, F[:, rival] - F[:, x] + TOL)
+            if len(part) and (part[:, :n].max(1)-part[:, x]).max() >= level - TOL:
+                return True
+        return False
+
     def report(self, ends, high):
         """Ratings of the b replaced assessors: one common value for the alternatives in high, another for the rest.
 
@@ -197,6 +228,33 @@ def overtakers(cs, w, x):
                 others = [y for y in range(n) if y != x]
                 out[rival] = np.stack([c.report(ends, others) if i == j else q.report(least[i][1], [rival])
                                        for i, q in enumerate(cs)], 2)
+                break
+    return out
+
+
+def potential_competitors(cs, w, x):
+    """Alternatives that may tie or beat x on the primary shortfall.
+
+    Empty result certifies a unique primary minimizer (up to the numerical
+    tolerance). The non-strict analogue of Theorem 2 is exact mathematically
+    when the attainable score sets are compact and represented exactly;
+    for relaxed endpoint regions or averaged faulty scores with an active
+    floor it is conservative. Do not interpret a nonempty set as a change
+    under the deterministic secondary tie-break.
+    """
+    n, J = cs[0].A.shape[1], len(cs)
+    out = set()
+    for rival in range(n):
+        if rival == x:
+            continue
+        # least_gap can stop within TOL of the minimum. Lower the
+        # returned level before weighting so a numerical overestimate
+        # cannot create an artificial uniqueness certificate.
+        least = [max(0., c.least_gap(rival)[0] - 2*TOL) for c in cs]
+        for j, c in enumerate(cs):
+            level = max([w[i] * least[i] for i in range(J) if i != j], default=0) / w[j]
+            if c.reaches(x, rival, level):
+                out.add(rival)
                 break
     return out
 
