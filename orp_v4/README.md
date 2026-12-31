@@ -17,9 +17,9 @@ The dependencies and archives are in the root of this repository. The repository
 - 864 calibration profiles and 2,880 synthetic test profiles; 25,920 method comparisons for the main test.
 - Full original public-data replay: 22,000 sampled panels × 3 conditions × 9 methods = 594,000 method-condition rows, not 594,000 independent observations.
 - The public-panel replay matches all 108 archived summary rows (756 numeric values, maximum absolute difference 0), all 33 zero-range rows, and all 48 contrast rows at reported precision.
-- All 24 reported result cells of manuscript Table 8 were matched in the audit.
+- All 24 reported result cells of Table S5 (supplementary text) were matched in the audit.
 
-File names that contain `table6` refer to the public-panel table, which is Table 8 of the manuscript. The exact test of the choice, the student-text application and the comparison of complete procedures are in `code/` and `archive_orp/` of the repository root.
+File names that contain `table6` refer to the public-panel table, which is Table S5 of the supplementary text. The exact test of the choice, the student-text application and the comparison of complete procedures are in `code/` and `archive_orp/` of the repository root.
 
 These checks concern mathematical consistency and reproduction of reported calculations, not independent external peer review, real university deployment, or empirical generalizability.
 
@@ -45,6 +45,6 @@ python ORP_V4/Verification/verify_public_archive.py REPO replay
 python ORP_V4/Verification/plot_magnitude.py replay/magnitude_recomputed_summary.csv replay
 ```
 
-The exact scan can be run with `python ORP_V4/Verification/range_v15.py`; its timing varies with hardware. Run the public-panel raw-data replay using the pinned upstream R data and instructions in [Public_panel_replay/README.txt](Public_panel_replay/README.txt). The optional Table 8 check additionally requires the manuscript DOCX and `python-docx`; the manuscript itself is intentionally not published here.
+The exact scan can be run with `python ORP_V4/Verification/range_v15.py`; its timing varies with hardware. Run the public-panel raw-data replay using the pinned upstream R data and instructions in [Public_panel_replay/README.txt](Public_panel_replay/README.txt). The optional Table S5 check additionally requires the DOCX of the supplementary text and `python-docx`; the manuscript itself is intentionally not published here.
 
 New verification files and outputs are kept exclusively in this folder to avoid altering its original hash manifest.

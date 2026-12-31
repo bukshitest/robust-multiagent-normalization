@@ -9,23 +9,23 @@
 
 | Manuscript item | Script | Output |
 |---|---|---|
-| Section 6.2, Table 6; Appendix C, Fig. C.1, Tables C.1 and C.2 (fully synthetic university platform example) | `orp_v4/University_case/ORP_university_case.py` | `orp_v4/University_case/` |
+| Section 6.2; supplementary text, Section S1: Fig. S1, Tables S1-S3 (fully synthetic university platform example) | `orp_v4/University_case/ORP_university_case.py` | `orp_v4/University_case/` |
 | Section 6.2: check over 200 further seeds | `code/university_seed_check.py` | `archive_orp/university_seed_check.csv` |
 | Section 5.5 (Algorithm 1, Theorem 2, Proposition 7) | `code/exact_choice.py` | |
 | Section 6.1, Tables 3-5, and Section 6.2: exact test of the choice | `code/decision_robustness.py`, `code/writing_case.py` | `archive_orp/robustness_*.csv` |
 | Section 6.1, Table 4: sets with a unique primary minimizer (43 raters) | `code/writing_uniqueness.py` | `archive_orp/uniqueness_writing.csv` |
 | Section 6.1, Fig. 1 | `code/make_figure_1.py` | |
-| Section 7.1: Table 7; Appendix B: further rules, constant ratings | `code/mean_aggregation_tables.py` (reads `archive/`) | `archive_orp/mean_summary.csv`, `archive_orp/mean_constant_ratings.csv` |
+| Section 7.1: Table 6; supplementary text, Section S2: further rules, constant ratings | `code/mean_aggregation_tables.py` (reads `archive/`) | `archive_orp/mean_summary.csv`, `archive_orp/mean_constant_ratings.csv` |
 | Section 7.1: bootstrap intervals | `orp_v4/Verification/verify_synthetic.py` | `orp_v4/Verification/synthetic_verification.json` |
 | Section 7.2, Fig. 2 | `code/magnitude.py`, `orp_v4/Verification/plot_magnitude.py` | `archive_extension/magnitude_summary.csv` |
-| Section 7.3, Table 8 | `code/panels.py`, `code/panels_contrasts.py` | `archive_extension/panels_*.csv`, `orp_v4/Public_panel_replay/` |
-| Section 7.4, Table 9: complete procedures and intervals | `code/pipeline_comparison.py`, `code/pipeline_contrasts.py` | `archive_orp/pipelines_*.csv` |
+| Section 7.3; supplementary text, Table S5 | `code/panels.py`, `code/panels_contrasts.py` | `archive_extension/panels_*.csv`, `orp_v4/Public_panel_replay/` |
+| Section 7.4, Table 7: complete procedures and intervals | `code/pipeline_comparison.py`, `code/pipeline_contrasts.py` | `archive_orp/pipelines_*.csv` |
 | Section 7.5 | `code/decision_stability.py`, `code/collapse_all_methods.py` | `archive/decision_stability.csv`, `archive_extension/collapse_all_methods.log` |
 | Section 7.6 | `code/exact_regression.py`, `code/range_v15.py`, `code/theory_checks.py` | `archive/exact_results.json`, `archive/range_v15_results.json`, `archive/theory_checks.json` |
 | Sections 5.5, 6.2 and 7.6 and Appendix A: strict overtaking versus ties, uniqueness counts, endpoint scan | `code/check_tie_boundary.py` | `archive_orp/tie_boundary_checks.json` |
 | Section 7.6: random checks of Theorem 2 and Proposition 7 | `code/check_exact_choice.py` | `archive_orp/exact_choice_checks.json` |
 | Section 8.1, Fig. 3 | `code/make_figure_3.py` | |
-| Table B.1 | `code/synthetic.py`, `code/calibration_bootstrap.py`, `code/experiment_v16.py` | `archive/synthetic_calibration.csv`, `archive/calibration_bootstrap.csv`, `archive/v16_sensitivity.csv` |
+| Appendix B; supplementary text, Table S4 | `code/synthetic.py`, `code/calibration_bootstrap.py`, `code/experiment_v16.py` | `archive/synthetic_calibration.csv`, `archive/calibration_bootstrap.csv`, `archive/v16_sensitivity.csv` |
 
 The university example contains no records of a real university, platform or expert. The `orp_v4/` folder has its own README with the replay instructions. The scripts added in `code/` for this manuscript run from an empty directory; `REPO` is the path of this repository:
 
