@@ -1,4 +1,4 @@
-"""Repeat the synthetic university experiment (Section 6, Step 7) for other seeds.
+"""Repeat the synthetic university experiment (Section 6.2) for other seeds.
 
 ORP_university_case.py is executed unchanged except for its SEED value, up to
 the point where it writes files. For each seed the script records how often the

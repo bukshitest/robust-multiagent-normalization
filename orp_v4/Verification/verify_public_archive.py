@@ -1,4 +1,4 @@
-"""Check the summary used by ORP Table 8; this is NOT a raw-data replay."""
+"""Check the summary used by ORP Table S5; this is NOT a raw-data replay."""
 import sys,pathlib,pandas as pd
 repo=pathlib.Path(sys.argv[1]);out=pathlib.Path(sys.argv[2]);d=pd.read_csv(repo/'archive_extension/panels_summary.csv')
 names=['Global min-max','Trimmed min-max','Regularized median']

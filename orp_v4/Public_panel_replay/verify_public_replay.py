@@ -1,6 +1,6 @@
 """Verify a replay against the original public-panel outputs and expected design.
 Usage: python verify_public_replay.py ORIGINAL_REPO REPLAY_DIR [MANUSCRIPT]
-Requires numpy, pandas; optional python-docx for Table 8 check.
+Requires numpy, pandas; optional python-docx for the Table S5 check (third argument: ORP_Supplementary_Text.docx).
 """
 import hashlib,json,sys
 from pathlib import Path
@@ -42,7 +42,7 @@ pd.DataFrame(t,columns=['Panel','Scale','As recorded','Tenfold error']).to_csv(r
 if len(sys.argv)>3:
  from docx import Document
  d=Document(sys.argv[3]);actual=[];ds=''
- for row in d.tables[7].rows[1:]:
+ for row in d.tables[4].rows[1:]:
   vals=[c.text for c in row.cells]
   ds=vals[0] or ds
   actual.append([ds,*vals[1:]])
