@@ -1,4 +1,4 @@
-"""Section 6.2: student writing rated by 43 raters (CRAN package immer, data.immer04a)."""
+"""Section 6.1: student writing rated by 43 raters (CRAN package immer, data.immer04a)."""
 import os
 from pathlib import Path
 
